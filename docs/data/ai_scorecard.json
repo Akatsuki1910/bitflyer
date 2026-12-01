@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-30T22:54:58.021461+09:00",
+  "generated_at": "2026-12-01T09:03:40.565236+09:00",
   "rules": {
     "flat_band": 0.005,
     "horizon_tolerance_h": 3.0,
     "reference": "判断の後に来た最初のルーティンの価格"
   },
   "summary": {
-    "n_calls": 195,
+    "n_calls": 198,
     "n_scored": 4,
     "n_void": 1,
-    "n_abstain": 187,
+    "n_abstain": 190,
     "n_pending": 3,
     "n": 4,
     "hit_rate": 0.25,
@@ -61,8 +61,8 @@
       "return": -0.13959251331651723,
       "n_trades": 2,
       "cost_paid": 4015.5237142310243,
-      "buy_and_hold_same_period": -0.20477718868280315,
-      "rules_median_same_period": -0.022704513293637207,
+      "buy_and_hold_same_period": -0.20154857792385183,
+      "rules_median_same_period": -0.02025503756117386,
       "rank": 6,
       "of": 10,
       "table": [
@@ -79,12 +79,12 @@
           "return": 0.009735986047187728
         },
         {
-          "strategy": "SMA 5/20 クロス",
-          "return": -0.02025503756117386
+          "strategy": "MACD 12/26/9",
+          "return": -0.018736686065657815
         },
         {
-          "strategy": "MACD 12/26/9",
-          "return": -0.022704513293637207
+          "strategy": "SMA 5/20 クロス",
+          "return": -0.02025503756117386
         },
         {
           "strategy": "Claudeの判断",
@@ -92,7 +92,7 @@
         },
         {
           "strategy": "RSI14 逆張り(30/70)",
-          "return": -0.14934125238195894
+          "return": -0.1458875712932507
         },
         {
           "strategy": "3か月モメンタム",
@@ -104,7 +104,7 @@
         },
         {
           "strategy": "買い持ち(Buy&Hold)",
-          "return": -0.20477718868280315
+          "return": -0.20154857792385183
         }
       ]
     },
@@ -114,8 +114,8 @@
       "return": -0.18267589684869445,
       "n_trades": 4,
       "cost_paid": 9046.547122968565,
-      "buy_and_hold_same_period": -0.3214433989717722,
-      "rules_median_same_period": -0.15897644693021784,
+      "buy_and_hold_same_period": -0.3146713227923821,
+      "rules_median_same_period": -0.1505829311035063,
       "rank": 6,
       "of": 10,
       "table": [
@@ -133,11 +133,11 @@
         },
         {
           "strategy": "MACD 12/26/9",
-          "return": -0.1430945891431632
+          "return": -0.13454257047285512
         },
         {
           "strategy": "RSI14 逆張り(30/70)",
-          "return": -0.15897644693021784
+          "return": -0.1505829311035063
         },
         {
           "strategy": "Claudeの判断",
@@ -157,7 +157,7 @@
         },
         {
           "strategy": "買い持ち(Buy&Hold)",
-          "return": -0.3214433989717722
+          "return": -0.3146713227923821
         }
       ]
     },
@@ -167,7 +167,7 @@
       "return": 0.0,
       "n_trades": 0,
       "cost_paid": 0.0,
-      "buy_and_hold_same_period": 0.05972850678733033,
+      "buy_and_hold_same_period": 0.09864253393665146,
       "rules_median_same_period": 0.29717461459489747,
       "rank": 8,
       "of": 10,
@@ -181,24 +181,24 @@
           "return": 0.9812850678733029
         },
         {
-          "strategy": "SMA 20/50 クロス",
-          "return": 0.7356199095022624
+          "strategy": "MACD 12/26/9",
+          "return": 0.7792095752833119
         },
         {
-          "strategy": "MACD 12/26/9",
-          "return": 0.7161897962576262
+          "strategy": "SMA 20/50 クロス",
+          "return": 0.7356199095022624
         },
         {
           "strategy": "RSI14 逆張り(30/70)",
           "return": 0.29717461459489747
         },
         {
-          "strategy": "100日線より上で保有",
-          "return": 0.08847024648639401
+          "strategy": "買い持ち(Buy&Hold)",
+          "return": 0.09864253393665146
         },
         {
-          "strategy": "買い持ち(Buy&Hold)",
-          "return": 0.05972850678733033
+          "strategy": "100日線より上で保有",
+          "return": 0.08847024648639401
         },
         {
           "strategy": "Claudeの判断",
@@ -206,16 +206,86 @@
         },
         {
           "strategy": "3か月モメンタム",
-          "return": -0.18405173014479415
+          "return": -0.15408949649511539
         },
         {
           "strategy": "SMA 50/100 クロス",
-          "return": -0.32587245115309793
+          "return": -0.3011179809563287
         }
       ]
     }
   },
   "calls": [
+    {
+      "id": "2026-12-01-BTC",
+      "symbol": "BTC",
+      "made_at": "2026-12-01T01:17:34+09:00",
+      "position": "flat",
+      "outlook": "flat",
+      "confidence": null,
+      "horizon_h": 24,
+      "playbook_refs": [
+        "P-01",
+        "P-02",
+        "P-05",
+        "P-08",
+        "P-09",
+        "I-03",
+        "I-12",
+        "D-03"
+      ],
+      "status": "pending",
+      "ref_run_id": 244,
+      "ref_at": "2026-12-01T00:02:48.25567+00:00",
+      "ref_price": 9482661.0,
+      "waiting_for": "基準から約24時間後のルーティン"
+    },
+    {
+      "id": "2026-12-01-ETH",
+      "symbol": "ETH",
+      "made_at": "2026-12-01T01:17:34+09:00",
+      "position": "flat",
+      "outlook": "flat",
+      "confidence": null,
+      "horizon_h": 24,
+      "playbook_refs": [
+        "P-01",
+        "P-02",
+        "P-05",
+        "P-08",
+        "P-09",
+        "I-03",
+        "I-12",
+        "D-03"
+      ],
+      "status": "pending",
+      "ref_run_id": 244,
+      "ref_at": "2026-12-01T00:02:48.25567+00:00",
+      "ref_price": 264939.5,
+      "waiting_for": "基準から約24時間後のルーティン"
+    },
+    {
+      "id": "2026-12-01-BAT",
+      "symbol": "BAT",
+      "made_at": "2026-12-01T01:17:34+09:00",
+      "position": "flat",
+      "outlook": "flat",
+      "confidence": null,
+      "horizon_h": 24,
+      "playbook_refs": [
+        "P-01",
+        "P-04",
+        "P-07",
+        "P-08",
+        "B-01",
+        "D-05"
+      ],
+      "status": "pending",
+      "ref_run_id": 244,
+      "ref_at": "2026-12-01T00:02:48.25567+00:00",
+      "ref_price": 12.14,
+      "waiting_for": "基準から約24時間後のルーティン"
+    },
     {
       "id": "2026-11-30-BTC",
       "symbol": "BTC",
@@ -234,11 +304,16 @@
         "I-12",
         "D-03"
       ],
-      "status": "pending",
+      "status": "abstain",
       "ref_run_id": 241,
       "ref_at": "2026-11-29T19:13:42.776539+00:00",
       "ref_price": 9657224.0,
-      "waiting_for": "基準から約24時間後のルーティン"
+      "outcome_run_id": 244,
+      "outcome_at": "2026-12-01T00:02:48.25567+00:00",
+      "outcome_price": 9482661.0,
+      "change": -0.018075898415528147,
+      "realized": "down",
+      "elapsed_h": 28.8181886475
     },
     {
       "id": "2026-11-30-ETH",
@@ -258,11 +333,16 @@
         "I-12",
         "D-03"
       ],
-      "status": "pending",
+      "status": "abstain",
       "ref_run_id": 241,
       "ref_at": "2026-11-29T19:13:42.776539+00:00",
       "ref_price": 266486.5,
-      "waiting_for": "基準から約24時間後のルーティン"
+      "outcome_run_id": 244,
+      "outcome_at": "2026-12-01T00:02:48.25567+00:00",
+      "outcome_price": 264939.5,
+      "change": -0.005805172119413227,
+      "realized": "down",
+      "elapsed_h": 28.8181886475
     },
     {
       "id": "2026-11-30-BAT",
@@ -280,11 +360,16 @@
         "B-01",
         "D-05"
       ],
-      "status": "pending",
+      "status": "abstain",
       "ref_run_id": 241,
       "ref_at": "2026-11-29T19:13:42.776539+00:00",
       "ref_price": 11.79,
-      "waiting_for": "基準から約24時間後のルーティン"
+      "outcome_run_id": 244,
+      "outcome_at": "2026-12-01T00:02:48.25567+00:00",
+      "outcome_price": 12.14,
+      "change": 0.029686174724342873,
+      "realized": "up",
+      "elapsed_h": 28.8181886475
     },
     {
       "id": "2026-11-29-BTC",
