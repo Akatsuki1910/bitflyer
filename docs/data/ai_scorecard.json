@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:03:40.565236+09:00",
+  "generated_at": "2026-12-01T19:54:27.318982+09:00",
   "rules": {
     "flat_band": 0.005,
     "horizon_tolerance_h": 3.0,
@@ -61,9 +61,9 @@
       "return": -0.13959251331651723,
       "n_trades": 2,
       "cost_paid": 4015.5237142310243,
-      "buy_and_hold_same_period": -0.20154857792385183,
+      "buy_and_hold_same_period": -0.1769969819343381,
       "rules_median_same_period": -0.02025503756117386,
-      "rank": 6,
+      "rank": 7,
       "of": 10,
       "table": [
         {
@@ -75,24 +75,28 @@
           "return": 0.012974407171988611
         },
         {
-          "strategy": "100日線より上で保有",
-          "return": 0.009735986047187728
+          "strategy": "MACD 12/26/9",
+          "return": 0.011436195811619143
         },
         {
-          "strategy": "MACD 12/26/9",
-          "return": -0.018736686065657815
+          "strategy": "100日線より上で保有",
+          "return": 0.009735986047187728
         },
         {
           "strategy": "SMA 5/20 クロス",
           "return": -0.02025503756117386
         },
         {
+          "strategy": "RSI14 逆張り(30/70)",
+          "return": -0.1196244540898217
+        },
+        {
           "strategy": "Claudeの判断",
           "return": -0.13959251331651723
         },
         {
-          "strategy": "RSI14 逆張り(30/70)",
-          "return": -0.1458875712932507
+          "strategy": "買い持ち(Buy&Hold)",
+          "return": -0.1769969819343381
         },
         {
           "strategy": "3か月モメンタム",
@@ -101,10 +105,6 @@
         {
           "strategy": "SMA 50/100 クロス",
           "return": -0.20023785668206595
-        },
-        {
-          "strategy": "買い持ち(Buy&Hold)",
-          "return": -0.20154857792385183
         }
       ]
     },
@@ -114,8 +114,8 @@
       "return": -0.18267589684869445,
       "n_trades": 4,
       "cost_paid": 9046.547122968565,
-      "buy_and_hold_same_period": -0.3146713227923821,
-      "rules_median_same_period": -0.1505829311035063,
+      "buy_and_hold_same_period": -0.2938364535842467,
+      "rules_median_same_period": -0.12475956470692584,
       "rank": 6,
       "of": 10,
       "table": [
@@ -133,11 +133,11 @@
         },
         {
           "strategy": "MACD 12/26/9",
-          "return": -0.13454257047285512
+          "return": -0.10823155657675287
         },
         {
           "strategy": "RSI14 逆張り(30/70)",
-          "return": -0.1505829311035063
+          "return": -0.12475956470692584
         },
         {
           "strategy": "Claudeの判断",
@@ -157,7 +157,7 @@
         },
         {
           "strategy": "買い持ち(Buy&Hold)",
-          "return": -0.3146713227923821
+          "return": -0.2938364535842467
         }
       ]
     },
@@ -167,7 +167,7 @@
       "return": 0.0,
       "n_trades": 0,
       "cost_paid": 0.0,
-      "buy_and_hold_same_period": 0.09864253393665146,
+      "buy_and_hold_same_period": 0.08325791855203613,
       "rules_median_same_period": 0.29717461459489747,
       "rank": 8,
       "of": 10,
@@ -182,7 +182,7 @@
         },
         {
           "strategy": "MACD 12/26/9",
-          "return": 0.7792095752833119
+          "return": 0.7542947789243197
         },
         {
           "strategy": "SMA 20/50 クロス",
@@ -193,12 +193,12 @@
           "return": 0.29717461459489747
         },
         {
-          "strategy": "買い持ち(Buy&Hold)",
-          "return": 0.09864253393665146
-        },
-        {
           "strategy": "100日線より上で保有",
           "return": 0.08847024648639401
+        },
+        {
+          "strategy": "買い持ち(Buy&Hold)",
+          "return": 0.08325791855203613
         },
         {
           "strategy": "Claudeの判断",
@@ -206,11 +206,11 @@
         },
         {
           "strategy": "3か月モメンタム",
-          "return": -0.15408949649511539
+          "return": -0.1659350307287093
         },
         {
           "strategy": "SMA 50/100 クロス",
-          "return": -0.3011179809563287
+          "return": -0.3109046319643537
         }
       ]
     }
