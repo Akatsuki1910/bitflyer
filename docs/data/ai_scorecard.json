@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T04:14:26.214953+09:00",
+  "generated_at": "2026-12-06T12:14:38.457918+09:00",
   "rules": {
     "flat_band": 0.005,
     "horizon_tolerance_h": 3.0,
@@ -61,7 +61,7 @@
       "return": -0.13959251331651723,
       "n_trades": 2,
       "cost_paid": 4015.5237142310243,
-      "buy_and_hold_same_period": -0.41281645810099943,
+      "buy_and_hold_same_period": -0.40354497992243465,
       "rules_median_same_period": -0.13817076013890872,
       "rank": 6,
       "of": 10,
@@ -100,11 +100,11 @@
         },
         {
           "strategy": "RSI14 逆張り(30/70)",
-          "return": -0.37188318888089245
+          "return": -0.3619653848343988
         },
         {
           "strategy": "買い持ち(Buy&Hold)",
-          "return": -0.41281645810099943
+          "return": -0.40354497992243465
         }
       ]
     },
@@ -114,7 +114,7 @@
       "return": -0.18267589684869445,
       "n_trades": 4,
       "cost_paid": 9046.547122968565,
-      "buy_and_hold_same_period": -0.4481430465289229,
+      "buy_and_hold_same_period": -0.4258996992918809,
       "rules_median_same_period": -0.24911174313706463,
       "rank": 4,
       "of": 10,
@@ -148,16 +148,16 @@
           "return": -0.2518767368318944
         },
         {
+          "strategy": "RSI14 逆張り(30/70)",
+          "return": -0.28844274156595073
+        },
+        {
           "strategy": "MACD 12/26/9",
           "return": -0.30530914208340465
         },
         {
-          "strategy": "RSI14 逆張り(30/70)",
-          "return": -0.3160118181869942
-        },
-        {
           "strategy": "買い持ち(Buy&Hold)",
-          "return": -0.4481430465289229
+          "return": -0.4258996992918809
         }
       ]
     },
@@ -167,8 +167,8 @@
       "return": 0.0,
       "n_trades": 0,
       "cost_paid": 0.0,
-      "buy_and_hold_same_period": -0.1565610859728508,
-      "rules_median_same_period": 0.08847024648639401,
+      "buy_and_hold_same_period": -0.12850678733031673,
+      "rules_median_same_period": 0.10232713317351116,
       "rank": 7,
       "of": 10,
       "table": [
@@ -186,15 +186,15 @@
         },
         {
           "strategy": "MACD 12/26/9",
-          "return": 0.33859872955582015
+          "return": 0.31235169564296084
+        },
+        {
+          "strategy": "RSI14 逆張り(30/70)",
+          "return": 0.10232713317351116
         },
         {
           "strategy": "100日線より上で保有",
           "return": 0.08847024648639401
-        },
-        {
-          "strategy": "RSI14 逆張り(30/70)",
-          "return": 0.06684204373594227
         },
         {
           "strategy": "Claudeの判断",
@@ -202,7 +202,7 @@
         },
         {
           "strategy": "買い持ち(Buy&Hold)",
-          "return": -0.1565610859728508
+          "return": -0.12850678733031673
         },
         {
           "strategy": "3か月モメンタム",
@@ -210,7 +210,7 @@
         },
         {
           "strategy": "SMA 50/100 クロス",
-          "return": -0.4634612506188619
+          "return": -0.4456150046630515
         }
       ]
     }
