@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-09T15:44:26.632801+09:00",
+  "generated_at": "2026-12-10T01:56:59.580575+09:00",
   "rules": {
     "flat_band": 0.005,
     "horizon_tolerance_h": 3.0,
     "reference": "判断の後に来た最初のルーティンの価格"
   },
   "summary": {
-    "n_calls": 213,
+    "n_calls": 216,
     "n_scored": 4,
     "n_void": 1,
     "n_abstain": 205,
-    "n_pending": 3,
+    "n_pending": 6,
     "n": 4,
     "hit_rate": 0.25,
     "brier": 0.28447500000000003,
@@ -61,7 +61,7 @@
       "return": -0.13959251331651723,
       "n_trades": 2,
       "cost_paid": 4015.5237142310243,
-      "buy_and_hold_same_period": -0.35480945247707507,
+      "buy_and_hold_same_period": -0.31176634706277373,
       "rules_median_same_period": -0.13817076013890872,
       "rank": 6,
       "of": 10,
@@ -100,11 +100,11 @@
         },
         {
           "strategy": "RSI14 逆張り(30/70)",
-          "return": -0.3098324452969816
+          "return": -0.2637887533602875
         },
         {
           "strategy": "買い持ち(Buy&Hold)",
-          "return": -0.35480945247707507
+          "return": -0.31176634706277373
         }
       ]
     },
@@ -114,8 +114,8 @@
       "return": -0.18267589684869445,
       "n_trades": 4,
       "cost_paid": 9046.547122968565,
-      "buy_and_hold_same_period": -0.40935751931968833,
-      "rules_median_same_period": -0.24911174313706463,
+      "buy_and_hold_same_period": -0.3707349565104924,
+      "rules_median_same_period": -0.22006989262765853,
       "rank": 4,
       "of": 10,
       "table": [
@@ -140,6 +140,10 @@
           "return": -0.20440179515394696
         },
         {
+          "strategy": "RSI14 逆張り(30/70)",
+          "return": -0.22006989262765853
+        },
+        {
           "strategy": "3か月モメンタム",
           "return": -0.24911174313706463
         },
@@ -148,16 +152,12 @@
           "return": -0.2518767368318944
         },
         {
-          "strategy": "RSI14 逆張り(30/70)",
-          "return": -0.26793986390673763
-        },
-        {
           "strategy": "MACD 12/26/9",
-          "return": -0.30530914208340465
+          "return": -0.30684646547750016
         },
         {
           "strategy": "買い持ち(Buy&Hold)",
-          "return": -0.40935751931968833
+          "return": -0.3707349565104924
         }
       ]
     },
@@ -216,6 +216,77 @@
     }
   },
   "calls": [
+    {
+      "id": "2026-12-10-BTC",
+      "symbol": "BTC",
+      "made_at": "2026-12-10T01:18:24+09:00",
+      "position": "flat",
+      "outlook": "flat",
+      "confidence": null,
+      "horizon_h": 24,
+      "playbook_refs": [
+        "P-01",
+        "P-02",
+        "P-04",
+        "P-05",
+        "P-08",
+        "P-09",
+        "I-03",
+        "I-12",
+        "D-03"
+      ],
+      "status": "pending",
+      "ref_run_id": 268,
+      "ref_at": "2026-12-09T16:56:32.807202+00:00",
+      "ref_price": 8173680.0,
+      "waiting_for": "基準から約24時間後のルーティン"
+    },
+    {
+      "id": "2026-12-10-ETH",
+      "symbol": "ETH",
+      "made_at": "2026-12-10T01:18:24+09:00",
+      "position": "flat",
+      "outlook": "flat",
+      "confidence": null,
+      "horizon_h": 24,
+      "playbook_refs": [
+        "P-01",
+        "P-02",
+        "P-05",
+        "P-08",
+        "P-09",
+        "I-03",
+        "I-12",
+        "D-03"
+      ],
+      "status": "pending",
+      "ref_run_id": 268,
+      "ref_at": "2026-12-09T16:56:32.807202+00:00",
+      "ref_price": 243266.0,
+      "waiting_for": "基準から約24時間後のルーティン"
+    },
+    {
+      "id": "2026-12-10-BAT",
+      "symbol": "BAT",
+      "made_at": "2026-12-10T01:18:24+09:00",
+      "position": "flat",
+      "outlook": "flat",
+      "confidence": null,
+      "horizon_h": 24,
+      "playbook_refs": [
+        "P-01",
+        "P-04",
+        "P-08",
+        "B-01",
+        "D-05",
+        "I-03"
+      ],
+      "status": "pending",
+      "ref_run_id": 268,
+      "ref_at": "2026-12-09T16:56:32.807202+00:00",
+      "ref_price": 9.28,
+      "waiting_for": "基準から約24時間後のルーティン"
+    },
     {
       "id": "2026-12-09-BTC",
       "symbol": "BTC",
