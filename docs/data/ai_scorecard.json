@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-10T19:23:15.456683+09:00",
+  "generated_at": "2026-12-11T03:28:18.591876+09:00",
   "rules": {
     "flat_band": 0.005,
     "horizon_tolerance_h": 3.0,
     "reference": "判断の後に来た最初のルーティンの価格"
   },
   "summary": {
-    "n_calls": 216,
+    "n_calls": 219,
     "n_scored": 4,
     "n_void": 1,
-    "n_abstain": 208,
+    "n_abstain": 211,
     "n_pending": 3,
     "n": 4,
     "hit_rate": 0.25,
@@ -61,7 +61,7 @@
       "return": -0.13959251331651723,
       "n_trades": 2,
       "cost_paid": 4015.5237142310243,
-      "buy_and_hold_same_period": -0.3503839637806859,
+      "buy_and_hold_same_period": -0.3538843339081047,
       "rules_median_same_period": -0.13817076013890872,
       "rank": 6,
       "of": 10,
@@ -100,11 +100,11 @@
         },
         {
           "strategy": "RSI14 逆張り(30/70)",
-          "return": -0.30509845047377915
+          "return": -0.30884283560259296
         },
         {
           "strategy": "買い持ち(Buy&Hold)",
-          "return": -0.3503839637806859
+          "return": -0.3538843339081047
         }
       ]
     },
@@ -114,8 +114,8 @@
       "return": -0.18267589684869445,
       "n_trades": 4,
       "cost_paid": 9046.547122968565,
-      "buy_and_hold_same_period": -0.38989491382934005,
-      "rules_median_same_period": -0.2438173226232475,
+      "buy_and_hold_same_period": -0.3874375141462152,
+      "rules_median_same_period": -0.24077154720866545,
       "rank": 4,
       "of": 10,
       "table": [
@@ -141,7 +141,7 @@
         },
         {
           "strategy": "RSI14 逆張り(30/70)",
-          "return": -0.2438173226232475
+          "return": -0.24077154720866545
         },
         {
           "strategy": "3か月モメンタム",
@@ -153,11 +153,11 @@
         },
         {
           "strategy": "MACD 12/26/9",
-          "return": -0.32795170924443906
+          "return": -0.32524481285202744
         },
         {
           "strategy": "買い持ち(Buy&Hold)",
-          "return": -0.38989491382934005
+          "return": -0.3874375141462152
         }
       ]
     },
@@ -167,7 +167,7 @@
       "return": 0.0,
       "n_trades": 0,
       "cost_paid": 0.0,
-      "buy_and_hold_same_period": -0.1809954751131222,
+      "buy_and_hold_same_period": -0.17375565610859733,
       "rules_median_same_period": 0.08847024648639401,
       "rank": 7,
       "of": 10,
@@ -186,7 +186,7 @@
         },
         {
           "strategy": "MACD 12/26/9",
-          "return": 0.2333107835481616
+          "return": 0.2442129783198579
         },
         {
           "strategy": "100日線より上で保有",
@@ -194,7 +194,7 @@
         },
         {
           "strategy": "RSI14 逆張り(30/70)",
-          "return": 0.03593567551612398
+          "return": 0.04509311795162585
         },
         {
           "strategy": "Claudeの判断",
@@ -202,7 +202,7 @@
         },
         {
           "strategy": "買い持ち(Buy&Hold)",
-          "return": -0.1809954751131222
+          "return": -0.17375565610859733
         },
         {
           "strategy": "3か月モメンタム",
@@ -210,12 +210,83 @@
         },
         {
           "strategy": "SMA 50/100 クロス",
-          "return": -0.47900475516101926
+          "return": -0.4849112868870391
         }
       ]
     }
   },
   "calls": [
+    {
+      "id": "2026-12-11-BTC",
+      "symbol": "BTC",
+      "made_at": "2026-12-11T01:18:43+09:00",
+      "position": "flat",
+      "outlook": "flat",
+      "confidence": null,
+      "horizon_h": 24,
+      "playbook_refs": [
+        "P-01",
+        "P-02",
+        "P-04",
+        "P-05",
+        "P-08",
+        "P-09",
+        "I-03",
+        "I-12",
+        "D-03"
+      ],
+      "status": "pending",
+      "ref_run_id": 271,
+      "ref_at": "2026-12-10T18:27:55.521464+00:00",
+      "ref_price": 7673473.5,
+      "waiting_for": "基準から約24時間後のルーティン"
+    },
+    {
+      "id": "2026-12-11-ETH",
+      "symbol": "ETH",
+      "made_at": "2026-12-11T01:18:43+09:00",
+      "position": "flat",
+      "outlook": "flat",
+      "confidence": null,
+      "horizon_h": 24,
+      "playbook_refs": [
+        "P-01",
+        "P-02",
+        "P-05",
+        "P-08",
+        "P-09",
+        "I-03",
+        "I-12",
+        "D-03"
+      ],
+      "status": "pending",
+      "ref_run_id": 271,
+      "ref_at": "2026-12-10T18:27:55.521464+00:00",
+      "ref_price": 236809.0,
+      "waiting_for": "基準から約24時間後のルーティン"
+    },
+    {
+      "id": "2026-12-11-BAT",
+      "symbol": "BAT",
+      "made_at": "2026-12-11T01:18:43+09:00",
+      "position": "flat",
+      "outlook": "flat",
+      "confidence": null,
+      "horizon_h": 24,
+      "playbook_refs": [
+        "P-01",
+        "P-04",
+        "P-08",
+        "B-01",
+        "D-05",
+        "I-03"
+      ],
+      "status": "pending",
+      "ref_run_id": 271,
+      "ref_at": "2026-12-10T18:27:55.521464+00:00",
+      "ref_price": 9.13,
+      "waiting_for": "基準から約24時間後のルーティン"
+    },
     {
       "id": "2026-12-10-BTC",
       "symbol": "BTC",
@@ -235,11 +306,16 @@
         "I-12",
         "D-03"
       ],
-      "status": "pending",
+      "status": "abstain",
       "ref_run_id": 268,
       "ref_at": "2026-12-09T16:56:32.807202+00:00",
       "ref_price": 8173680.0,
-      "waiting_for": "基準から約24時間後のルーティン"
+      "outcome_run_id": 271,
+      "outcome_at": "2026-12-10T18:27:55.521464+00:00",
+      "outcome_price": 7673473.5,
+      "change": -0.06119722083565782,
+      "realized": "down",
+      "elapsed_h": 25.522976183888886
     },
     {
       "id": "2026-12-10-ETH",
@@ -259,11 +335,16 @@
         "I-12",
         "D-03"
       ],
-      "status": "pending",
+      "status": "abstain",
       "ref_run_id": 268,
       "ref_at": "2026-12-09T16:56:32.807202+00:00",
       "ref_price": 243266.0,
-      "waiting_for": "基準から約24時間後のルーティン"
+      "outcome_run_id": 271,
+      "outcome_at": "2026-12-10T18:27:55.521464+00:00",
+      "outcome_price": 236809.0,
+      "change": -0.026542961202963067,
+      "realized": "down",
+      "elapsed_h": 25.522976183888886
     },
     {
       "id": "2026-12-10-BAT",
@@ -281,11 +362,16 @@
         "D-05",
         "I-03"
       ],
-      "status": "pending",
+      "status": "abstain",
       "ref_run_id": 268,
       "ref_at": "2026-12-09T16:56:32.807202+00:00",
       "ref_price": 9.28,
-      "waiting_for": "基準から約24時間後のルーティン"
+      "outcome_run_id": 271,
+      "outcome_at": "2026-12-10T18:27:55.521464+00:00",
+      "outcome_price": 9.13,
+      "change": -0.016163793103448176,
+      "realized": "down",
+      "elapsed_h": 25.522976183888886
     },
     {
       "id": "2026-12-09-BTC",
