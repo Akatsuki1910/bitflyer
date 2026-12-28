@@ -1,79 +1,5 @@
 [
   {
-    "ran_at": "2026-09-16T09:18:50.660288+09:00",
-    "slot": "morning",
-    "run_id": 19,
-    "prices": {
-      "BTC": 11755537.0,
-      "ETH": 373474.0,
-      "BAT": 11.18
-    },
-    "n_trades": 2,
-    "summary": "朝のルーティン: 3銘柄 × 9戦略を判定＋Claudeの判断3銘柄、2件約定、ニュース29件。首位は BAT 3か月モメンタム (+0.00%)",
-    "standings": [
-      {
-        "symbol": "BAT",
-        "strategy": "3か月モメンタム",
-        "holding": false,
-        "cash": 1000000.0,
-        "qty": 0.0,
-        "equity": 1000000.0,
-        "total_return": 0.0,
-        "n_trades": 0,
-        "realized_pnl": 0.0,
-        "cost_paid": 0.0
-      },
-      {
-        "symbol": "BAT",
-        "strategy": "Claudeの判断",
-        "holding": false,
-        "cash": 1000000.0,
-        "qty": 0.0,
-        "equity": 1000000.0,
-        "total_return": 0.0,
-        "n_trades": 0,
-        "realized_pnl": 0.0,
-        "cost_paid": 0.0
-      },
-      {
-        "symbol": "BAT",
-        "strategy": "SMA 50/100 クロス",
-        "holding": false,
-        "cash": 1000000.0,
-        "qty": 0.0,
-        "equity": 1000000.0,
-        "total_return": 0.0,
-        "n_trades": 0,
-        "realized_pnl": 0.0,
-        "cost_paid": 0.0
-      },
-      {
-        "symbol": "BTC",
-        "strategy": "Claudeの判断",
-        "holding": false,
-        "cash": 1000000.0,
-        "qty": 0.0,
-        "equity": 1000000.0,
-        "total_return": 0.0,
-        "n_trades": 0,
-        "realized_pnl": 0.0,
-        "cost_paid": 0.0
-      },
-      {
-        "symbol": "BTC",
-        "strategy": "MACD 12/26/9",
-        "holding": false,
-        "cash": 1000000.0,
-        "qty": 0.0,
-        "equity": 1000000.0,
-        "total_return": 0.0,
-        "n_trades": 0,
-        "realized_pnl": 0.0,
-        "cost_paid": 0.0
-      }
-    ]
-  },
-  {
     "ran_at": "2026-09-16T17:40:40.401770+09:00",
     "slot": "noon",
     "run_id": 20,
@@ -22193,6 +22119,80 @@
         "n_trades": 9,
         "realized_pnl": 231614.81081899407,
         "cost_paid": 215677.29173994914
+      }
+    ]
+  },
+  {
+    "ran_at": "2026-12-29T06:29:02.936599+09:00",
+    "slot": "evening",
+    "run_id": 326,
+    "prices": {
+      "BTC": 7940652.5,
+      "ETH": 254150.5,
+      "BAT": 9.96
+    },
+    "n_trades": 0,
+    "summary": "晩のルーティン: 3銘柄 × 9戦略を判定＋Claudeの判断3銘柄、0件約定、ニュース18件。首位は BAT ドンチャン 20/10 ブレイク (+73.15%)",
+    "standings": [
+      {
+        "symbol": "BAT",
+        "strategy": "ドンチャン 20/10 ブレイク",
+        "holding": true,
+        "cash": 0.0,
+        "qty": 173849.48443533084,
+        "equity": 1731540.8649758953,
+        "total_return": 0.7315408649758952,
+        "n_trades": 5,
+        "realized_pnl": 980736.7159654987,
+        "cost_paid": 135428.8103780968
+      },
+      {
+        "symbol": "BAT",
+        "strategy": "SMA 5/20 クロス",
+        "holding": true,
+        "cash": 0.0,
+        "qty": 166901.78387141117,
+        "equity": 1662341.7673592553,
+        "total_return": 0.6623417673592553,
+        "n_trades": 3,
+        "realized_pnl": 881150.0060146755,
+        "cost_paid": 94883.9538221159
+      },
+      {
+        "symbol": "BAT",
+        "strategy": "SMA 20/50 クロス",
+        "holding": false,
+        "cash": 1647900.878142668,
+        "qty": 0.0,
+        "equity": 1647900.878142668,
+        "total_return": 0.6479008781426678,
+        "n_trades": 2,
+        "realized_pnl": 647900.878142668,
+        "cost_paid": 53238.47330343195
+      },
+      {
+        "symbol": "BAT",
+        "strategy": "MACD 12/26/9",
+        "holding": true,
+        "cash": 0.0,
+        "qty": 129389.91019578394,
+        "equity": 1288723.5055500083,
+        "total_return": 0.28872350555000836,
+        "n_trades": 13,
+        "realized_pnl": 270945.33188910806,
+        "cost_paid": 286609.67394616257
+      },
+      {
+        "symbol": "BAT",
+        "strategy": "100日線より上で保有",
+        "holding": false,
+        "cash": 1088470.246486394,
+        "qty": 0.0,
+        "equity": 1088470.246486394,
+        "total_return": 0.08847024648639401,
+        "n_trades": 4,
+        "realized_pnl": 88470.24648639397,
+        "cost_paid": 78844.31913651447
       }
     ]
   }
