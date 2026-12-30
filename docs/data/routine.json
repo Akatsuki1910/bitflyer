@@ -1,92 +1,92 @@
 {
-  "run_id": 329,
-  "slot": "evening",
-  "slot_ja": "晩",
-  "ran_at": "2026-12-30T03:49:17.064344+09:00",
-  "summary": "晩のルーティン: 3銘柄 × 9戦略を判定＋Claudeの判断3銘柄、0件約定、ニュース25件。首位は BAT ドンチャン 20/10 ブレイク (+76.11%)",
+  "run_id": 330,
+  "slot": "morning",
+  "slot_ja": "朝",
+  "ran_at": "2026-12-30T11:41:02.239410+09:00",
+  "summary": "朝のルーティン: 3銘柄 × 9戦略を判定＋Claudeの判断3銘柄、0件約定、ニュース27件。首位は BAT ドンチャン 20/10 ブレイク (+77.67%)",
   "market": {
     "BTC": {
       "venue": "板(Lightning)",
       "product_code": "BTC_JPY",
-      "price": 7786536.5,
-      "best_bid": 7786261.0,
-      "best_ask": 7786812.0,
-      "spread": 3.538158461082151e-05,
-      "volume_24h": 268.25313551,
-      "ltp": 7789209.0,
-      "change_24h": -0.013766384884527243,
-      "reference_price": 7781609.0,
+      "price": 7819708.5,
+      "best_bid": 7817005.0,
+      "best_ask": 7822412.0,
+      "spread": 0.0003457290000004476,
+      "volume_24h": 218.19900556,
+      "ltp": 7819804.0,
+      "change_24h": -0.019180566315852566,
+      "reference_price": 7814872.0,
       "hanbaijo_only": false
     },
     "ETH": {
       "venue": "板(Lightning)",
       "product_code": "ETH_JPY",
-      "price": 248935.5,
-      "best_bid": 248852.0,
-      "best_ask": 249019.0,
-      "spread": 0.00033542825350341756,
-      "volume_24h": 2124.7658681,
-      "ltp": 248851.0,
-      "change_24h": -0.007928845362275788,
-      "reference_price": 248882.0,
+      "price": 250689.0,
+      "best_bid": 250610.0,
+      "best_ask": 250768.0,
+      "spread": 0.0003151314975926347,
+      "volume_24h": 1723.77119,
+      "ltp": 250730.0,
+      "change_24h": -0.021928750012676045,
+      "reference_price": 250507.0,
       "hanbaijo_only": false
     },
     "BAT": {
       "venue": "参考(CoinGecko)",
-      "price": 10.13,
-      "change_24h": 0.018141624810546923,
-      "volume_24h": 1273288273.623057,
-      "reference_price": 10.13,
+      "price": 10.22,
+      "change_24h": 0.00749321496053396,
+      "volume_24h": 1293219902.6317625,
+      "reference_price": 10.22,
       "hanbaijo_only": true
     }
   },
   "indicators": {
     "fear_greed": {
       "label": "Fear & Greed Index (Extreme Fear)",
-      "value": 12,
+      "value": 10,
       "text": "Extreme Fear",
       "source": "alternative.me"
     },
     "btc_dominance": {
       "label": "BTC ドミナンス(%)",
-      "value": 54.14012018333262,
+      "value": 54.11841372489168,
       "source": "CoinGecko /global"
     },
     "total_market_cap_jpy": {
       "label": "暗号資産の時価総額合計(円)",
-      "value": 288437886542132.4,
+      "value": 288099206711500.25,
       "source": "CoinGecko /global"
     },
     "market_cap_change_24h": {
       "label": "時価総額の24時間変化(%)",
-      "value": -3.8424588264132584,
+      "value": -4.205502696628229,
       "source": "CoinGecko /global"
     },
     "fx_premium": {
       "label": "FX_BTC_JPY の現物乖離(%)",
-      "value": -0.04919388742350428,
+      "value": 0.04314099432223273,
       "source": "bitFlyer getticker"
     },
     "spread_BTC": {
       "label": "BTC 板スプレッド片道(%)",
-      "value": 0.0035381584610821508,
+      "value": 0.03457290000004476,
       "source": "bitFlyer getticker"
     },
     "spread_ETH": {
       "label": "ETH 板スプレッド片道(%)",
-      "value": 0.033542825350341754,
+      "value": 0.03151314975926347,
       "source": "bitFlyer getticker"
     },
     "news_tone_BTC": {
       "label": "BTC ニュースのトーン",
-      "value": -7,
-      "text": "弱気寄り / 20件",
+      "value": -8,
+      "text": "弱気寄り / 21件",
       "source": "RSS"
     },
     "news_tone_ETH": {
       "label": "ETH ニュースのトーン",
-      "value": 0,
-      "text": "中立 / 5件",
+      "value": 1,
+      "text": "中立 / 6件",
       "source": "RSS"
     },
     "news_tone_BAT": {
@@ -97,6 +97,78 @@
     }
   },
   "news": [
+    {
+      "source": "CoinPost",
+      "lang": "ja",
+      "title": "2027年のビットコイン価格、6〜9万ドルで推移と予想＝コインシェアーズ",
+      "link": "https://coinpost.jp/?p=750466",
+      "summary": "コインシェアーズが2027年の仮想通貨市場展望レポートを発表。ビットコインの価格予想や、資産トークン化が投資家に与えるリターン、クラリティー法案などについて見解を示した。",
+      "published": "2026-12-30T09:00:07+09:00",
+      "coins": [
+        "BTC"
+      ],
+      "score": 0
+    },
+    {
+      "source": "Cointelegraph",
+      "lang": "en",
+      "title": "21Shares to shutter 9 US crypto ETFs in January",
+      "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup.",
+      "published": "2026-12-30T08:02:40+09:00",
+      "coins": [
+        "ETH"
+      ],
+      "score": 0
+    },
+    {
+      "source": "Cointelegraph",
+      "lang": "en",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "published": "2026-12-30T07:19:46+09:00",
+      "coins": [
+        "BTC"
+      ],
+      "score": 0
+    },
+    {
+      "source": "Cointelegraph",
+      "lang": "en",
+      "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+      "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
+      "published": "2026-12-30T07:12:43+09:00",
+      "coins": [
+        "BTC"
+      ],
+      "score": -1
+    },
+    {
+      "source": "Cointelegraph",
+      "lang": "en",
+      "title": "Ethereum to pause attester slashing amid AI security concerns",
+      "link": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures.",
+      "published": "2026-12-30T05:35:54+09:00",
+      "coins": [
+        "ETH"
+      ],
+      "score": 1
+    },
+    {
+      "source": "Cointelegraph",
+      "lang": "en",
+      "title": "Argentina rules out crypto payments for citizenship amid economic recession",
+      "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "The decision comes as Bitcoin heads for a second consecutive annual loss and Argentina seeks foreign capital to meet its debt obligations.",
+      "published": "2026-12-30T04:07:10+09:00",
+      "coins": [
+        "BTC"
+      ],
+      "score": 0
+    },
     {
       "source": "Cointelegraph",
       "lang": "en",
@@ -152,18 +224,6 @@
       "link": "https://coinpost.jp/?p=754016",
       "summary": "ビットワイズのドラゴシュ氏が、ビットコインの「失われた10年」入りの可能性を指摘した。国家の準備資産採用の遅れや量子リスクを挙げる一方、複数のモデルは「極めて割安」を示すと分析している。",
       "published": "2026-12-29T22:30:21+09:00",
-      "coins": [
-        "BTC"
-      ],
-      "score": 0
-    },
-    {
-      "source": "Cointelegraph",
-      "lang": "en",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "published": "2026-12-29T22:28:28+09:00",
       "coins": [
         "BTC"
       ],
@@ -336,77 +396,17 @@
         "ETH"
       ],
       "score": 0
-    },
-    {
-      "source": "Cointelegraph",
-      "lang": "en",
-      "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
-      "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.",
-      "published": "2026-12-29T04:17:10+09:00",
-      "coins": [
-        "BTC"
-      ],
-      "score": -1
-    },
-    {
-      "source": "Cointelegraph",
-      "lang": "en",
-      "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
-      "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets.",
-      "published": "2026-12-29T01:43:29+09:00",
-      "coins": [
-        "BTC"
-      ],
-      "score": -1
-    },
-    {
-      "source": "Cointelegraph",
-      "lang": "en",
-      "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
-      "link": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred shares and add $57.4 million to its cash balance.",
-      "published": "2026-12-28T23:17:03+09:00",
-      "coins": [
-        "BTC"
-      ],
-      "score": 0
-    },
-    {
-      "source": "Cointelegraph",
-      "lang": "en",
-      "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
-      "link": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Crypto exchanges could assess how projects protect private keys and whether they are implementing plans to adopt post-quantum cryptography.",
-      "published": "2026-12-28T22:02:24+09:00",
-      "coins": [
-        "ETH"
-      ],
-      "score": 0
-    },
-    {
-      "source": "Cointelegraph",
-      "lang": "en",
-      "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
-      "link": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.",
-      "published": "2026-12-28T19:36:35+09:00",
-      "coins": [
-        "BTC"
-      ],
-      "score": 0
     }
   ],
   "news_tone": {
     "BTC": {
-      "count": 20,
-      "tone": -7,
+      "count": 21,
+      "tone": -8,
       "mood": "弱気寄り"
     },
     "ETH": {
-      "count": 5,
-      "tone": 0,
+      "count": 6,
+      "tone": 1,
       "mood": "中立"
     },
     "BAT": {
@@ -421,10 +421,10 @@
       "strategy": "買い持ち(Buy&Hold)",
       "signal": 1,
       "action": "保有継続",
-      "rationale": "買い持ちは常に保有。現在値 7,786,536円。 参考: 直近のニュース20件のトーンは弱気寄り。 往復コストは約0.41%（板(Lightning)）。",
+      "rationale": "買い持ちは常に保有。現在値 7,819,708円。 参考: 直近のニュース21件のトーンは弱気寄り。 往復コストは約0.47%（板(Lightning)）。",
       "indicators": {
-        "price": 7786536.5,
-        "cost_rate_pct": 0.20353815846108217,
+        "price": 7819708.5,
+        "cost_rate_pct": 0.23457290000004474,
         "venue": "板(Lightning)"
       }
     },
@@ -433,13 +433,13 @@
       "strategy": "SMA 5/20 クロス",
       "signal": 1,
       "action": "保有継続",
-      "rationale": "短期5日線 7,930,181円 が長期20日線 7,610,175円 の上（乖離 +4.20%）。上なら保有、下なら現金。 参考: 直近のニュース20件のトーンは弱気寄り。 往復コストは約0.41%（板(Lightning)）。",
+      "rationale": "短期5日線 7,961,781円 が長期20日線 7,618,076円 の上（乖離 +4.51%）。上なら保有、下なら現金。 参考: 直近のニュース21件のトーンは弱気寄り。 往復コストは約0.47%（板(Lightning)）。",
       "indicators": {
-        "price": 7786536.5,
-        "sma5": 7930180.672462987,
-        "sma20": 7610175.411248691,
-        "gap_pct": 4.204965640362146,
-        "cost_rate_pct": 0.20353815846108217,
+        "price": 7819708.5,
+        "sma5": 7961781.06207711,
+        "sma20": 7618075.5086522205,
+        "gap_pct": 4.511711035609012,
+        "cost_rate_pct": 0.23457290000004474,
         "venue": "板(Lightning)"
       }
     },
@@ -448,13 +448,13 @@
       "strategy": "SMA 20/50 クロス",
       "signal": 0,
       "action": "様子見",
-      "rationale": "短期20日線 7,610,175円 が長期50日線 8,741,528円 の下（乖離 -12.94%）。上なら保有、下なら現金。 参考: 直近のニュース20件のトーンは弱気寄り。 往復コストは約0.41%（板(Lightning)）。",
+      "rationale": "短期20日線 7,618,076円 が長期50日線 8,744,688円 の下（乖離 -12.88%）。上なら保有、下なら現金。 参考: 直近のニュース21件のトーンは弱気寄り。 往復コストは約0.47%（板(Lightning)）。",
       "indicators": {
-        "price": 7786536.5,
-        "sma20": 7610175.411248691,
-        "sma50": 8741528.338349469,
-        "gap_pct": -12.942278321486212,
-        "cost_rate_pct": 0.20353815846108217,
+        "price": 7819708.5,
+        "sma20": 7618075.5086522205,
+        "sma50": 8744688.377310881,
+        "gap_pct": -12.883396412178506,
+        "cost_rate_pct": 0.23457290000004474,
         "venue": "板(Lightning)"
       }
     },
@@ -463,13 +463,13 @@
       "strategy": "SMA 50/100 クロス",
       "signal": 0,
       "action": "様子見",
-      "rationale": "短期50日線 8,741,528円 が長期100日線 10,814,959円 の下（乖離 -19.17%）。上なら保有、下なら現金。 参考: 直近のニュース20件のトーンは弱気寄り。 往復コストは約0.41%（板(Lightning)）。",
+      "rationale": "短期50日線 8,744,688円 が長期100日線 10,816,539円 の下（乖離 -19.15%）。上なら保有、下なら現金。 参考: 直近のニュース21件のトーンは弱気寄り。 往復コストは約0.47%（板(Lightning)）。",
       "indicators": {
-        "price": 7786536.5,
-        "sma50": 8741528.338349469,
-        "sma100": 10814959.170983575,
-        "gap_pct": -19.171878505071938,
-        "cost_rate_pct": 0.20353815846108217,
+        "price": 7819708.5,
+        "sma50": 8744688.377310881,
+        "sma100": 10816539.19046428,
+        "gap_pct": -19.15447054433007,
+        "cost_rate_pct": 0.23457290000004474,
         "venue": "板(Lightning)"
       }
     },
@@ -478,12 +478,12 @@
       "strategy": "100日線より上で保有",
       "signal": 0,
       "action": "様子見",
-      "rationale": "現在値 7,786,536円 が100日線 10,814,959円 を下回っている（-28.00%）。上なら保有。 参考: 直近のニュース20件のトーンは弱気寄り。 往復コストは約0.41%（板(Lightning)）。",
+      "rationale": "現在値 7,819,708円 が100日線 10,816,539円 を下回っている（-27.71%）。上なら保有。 参考: 直近のニュース21件のトーンは弱気寄り。 往復コストは約0.47%（板(Lightning)）。",
       "indicators": {
-        "price": 7786536.5,
-        "sma100": 10814959.170983575,
-        "gap_pct": -28.00216462313424,
-        "cost_rate_pct": 0.20353815846108217,
+        "price": 7819708.5,
+        "sma100": 10816539.19046428,
+        "gap_pct": -27.70600316509968,
+        "cost_rate_pct": 0.23457290000004474,
         "venue": "板(Lightning)"
       }
     },
@@ -492,13 +492,13 @@
       "strategy": "RSI14 逆張り(30/70)",
       "signal": 1,
       "action": "保有継続",
-      "rationale": "RSI14 は 45.0。30〜70の中立ゾーンなので前回の状態を引き継ぐ。 参考: 直近のニュース20件のトーンは弱気寄り。 往復コストは約0.41%（板(Lightning)）。",
+      "rationale": "RSI14 は 45.4。30〜70の中立ゾーンなので前回の状態を引き継ぐ。 参考: 直近のニュース21件のトーンは弱気寄り。 往復コストは約0.47%（板(Lightning)）。",
       "indicators": {
-        "price": 7786536.5,
-        "rsi14": 45.02869932491713,
+        "price": 7819708.5,
+        "rsi14": 45.44331274643606,
         "buy_below": 30,
         "sell_above": 70,
-        "cost_rate_pct": 0.20353815846108217,
+        "cost_rate_pct": 0.23457290000004474,
         "venue": "板(Lightning)"
       }
     },
@@ -507,12 +507,12 @@
       "strategy": "ドンチャン 20/10 ブレイク",
       "signal": 0,
       "action": "様子見",
-      "rationale": "現在値 7,786,536円 / 20日高値 8,123,029円 / 10日安値 7,275,825円。高値と安値の間なので前回の状態を継続。 参考: 直近のニュース20件のトーンは弱気寄り。 往復コストは約0.41%（板(Lightning)）。",
+      "rationale": "現在値 7,819,708円 / 20日高値 8,123,029円 / 10日安値 7,275,825円。高値と安値の間なので前回の状態を継続。 参考: 直近のニュース21件のトーンは弱気寄り。 往復コストは約0.47%（板(Lightning)）。",
       "indicators": {
-        "price": 7786536.5,
+        "price": 7819708.5,
         "high20": 8123028.799247446,
         "low10": 7275825.019251481,
-        "cost_rate_pct": 0.20353815846108217,
+        "cost_rate_pct": 0.23457290000004474,
         "venue": "板(Lightning)"
       }
     },
@@ -521,12 +521,12 @@
       "strategy": "3か月モメンタム",
       "signal": 0,
       "action": "様子見",
-      "rationale": "90日前 13,168,569円 に対して現在値 7,786,536円 は安い（-40.87%）。高ければ保有。 参考: 直近のニュース20件のトーンは弱気寄り。 往復コストは約0.41%（板(Lightning)）。",
+      "rationale": "90日前 13,168,569円 に対して現在値 7,819,708円 は安い（-40.62%）。高ければ保有。 参考: 直近のニュース21件のトーンは弱気寄り。 往復コストは約0.47%（板(Lightning)）。",
       "indicators": {
-        "price": 7786536.5,
+        "price": 7819708.5,
         "price_90d_ago": 13168569.17810972,
-        "change_pct": -40.87029202121929,
-        "cost_rate_pct": 0.20353815846108217,
+        "change_pct": -40.618389179298234,
+        "cost_rate_pct": 0.23457290000004474,
         "venue": "板(Lightning)"
       }
     },
@@ -535,13 +535,13 @@
       "strategy": "MACD 12/26/9",
       "signal": 1,
       "action": "保有継続",
-      "rationale": "MACD線 -217,776 がシグナル線 -364,592 の上（ヒストグラム +146,816）。上なら保有。 参考: 直近のニュース20件のトーンは弱気寄り。 往復コストは約0.41%（板(Lightning)）。",
+      "rationale": "MACD線 -207,442 がシグナル線 -360,932 の上（ヒストグラム +153,490）。上なら保有。 参考: 直近のニュース21件のトーンは弱気寄り。 往復コストは約0.47%（板(Lightning)）。",
       "indicators": {
-        "price": 7786536.5,
-        "macd": -217776.204971781,
-        "macd_signal": -364592.08346501953,
-        "histogram": 146815.87849323853,
-        "cost_rate_pct": 0.20353815846108217,
+        "price": 7819708.5,
+        "macd": -207441.67796354368,
+        "macd_signal": -360931.90693148656,
+        "histogram": 153490.22896794288,
+        "cost_rate_pct": 0.23457290000004474,
         "venue": "板(Lightning)"
       }
     },
@@ -550,10 +550,10 @@
       "strategy": "買い持ち(Buy&Hold)",
       "signal": 1,
       "action": "保有継続",
-      "rationale": "買い持ちは常に保有。現在値 248,936円。 参考: 直近のニュース5件のトーンは中立。 往復コストは約0.47%（板(Lightning)）。",
+      "rationale": "買い持ちは常に保有。現在値 250,689円。 参考: 直近のニュース6件のトーンは中立。 往復コストは約0.46%（板(Lightning)）。",
       "indicators": {
-        "price": 248935.5,
-        "cost_rate_pct": 0.23354282535034177,
+        "price": 250689.0,
+        "cost_rate_pct": 0.2315131497592635,
         "venue": "板(Lightning)"
       }
     },
@@ -562,13 +562,13 @@
       "strategy": "SMA 5/20 クロス",
       "signal": 1,
       "action": "保有継続",
-      "rationale": "短期5日線 253,670円 が長期20日線 242,217円 の上（乖離 +4.73%）。上なら保有、下なら現金。 参考: 直近のニュース5件のトーンは中立。 往復コストは約0.47%（板(Lightning)）。",
+      "rationale": "短期5日線 254,884円 が長期20日線 242,521円 の上（乖離 +5.10%）。上なら保有、下なら現金。 参考: 直近のニュース6件のトーンは中立。 往復コストは約0.46%（板(Lightning)）。",
       "indicators": {
-        "price": 248935.5,
-        "sma5": 253670.0948300703,
-        "sma20": 242217.33300294325,
-        "gap_pct": 4.728299864067886,
-        "cost_rate_pct": 0.23354282535034177,
+        "price": 250689.0,
+        "sma5": 254884.23811169117,
+        "sma20": 242520.8688233485,
+        "gap_pct": 5.097857907373782,
+        "cost_rate_pct": 0.2315131497592635,
         "venue": "板(Lightning)"
       }
     },
@@ -577,13 +577,13 @@
       "strategy": "SMA 20/50 クロス",
       "signal": 0,
       "action": "様子見",
-      "rationale": "短期20日線 242,217円 が長期50日線 258,939円 の下（乖離 -6.46%）。上なら保有、下なら現金。 参考: 直近のニュース5件のトーンは中立。 往復コストは約0.47%（板(Lightning)）。",
+      "rationale": "短期20日線 242,521円 が長期50日線 259,060円 の下（乖離 -6.38%）。上なら保有、下なら現金。 参考: 直近のニュース6件のトーンは中立。 往復コストは約0.46%（板(Lightning)）。",
       "indicators": {
-        "price": 248935.5,
-        "sma20": 242217.33300294325,
-        "sma50": 258938.98210979058,
-        "gap_pct": -6.457756561257089,
-        "cost_rate_pct": 0.23354282535034177,
+        "price": 250689.0,
+        "sma20": 242520.8688233485,
+        "sma50": 259060.39643795267,
+        "gap_pct": -6.38442920725073,
+        "cost_rate_pct": 0.2315131497592635,
         "venue": "板(Lightning)"
       }
     },
@@ -592,13 +592,13 @@
       "strategy": "SMA 50/100 クロス",
       "signal": 0,
       "action": "様子見",
-      "rationale": "短期50日線 258,939円 が長期100日線 324,517円 の下（乖離 -20.21%）。上なら保有、下なら現金。 参考: 直近のニュース5件のトーンは中立。 往復コストは約0.47%（板(Lightning)）。",
+      "rationale": "短期50日線 259,060円 が長期100日線 324,577円 の下（乖離 -20.19%）。上なら保有、下なら現金。 参考: 直近のニュース6件のトーンは中立。 往復コストは約0.46%（板(Lightning)）。",
       "indicators": {
-        "price": 248935.5,
-        "sma50": 258938.98210979058,
-        "sma100": 324516.58631362376,
-        "gap_pct": -20.207781965405236,
-        "cost_rate_pct": 0.23354282535034177,
+        "price": 250689.0,
+        "sma50": 259060.39643795267,
+        "sma100": 324577.2934777048,
+        "gap_pct": -20.185298958459796,
+        "cost_rate_pct": 0.2315131497592635,
         "venue": "板(Lightning)"
       }
     },
@@ -607,12 +607,12 @@
       "strategy": "100日線より上で保有",
       "signal": 0,
       "action": "様子見",
-      "rationale": "現在値 248,936円 が100日線 324,517円 を下回っている（-23.29%）。上なら保有。 参考: 直近のニュース5件のトーンは中立。 往復コストは約0.47%（板(Lightning)）。",
+      "rationale": "現在値 250,689円 が100日線 324,577円 を下回っている（-22.76%）。上なら保有。 参考: 直近のニュース6件のトーンは中立。 往復コストは約0.46%（板(Lightning)）。",
       "indicators": {
-        "price": 248935.5,
-        "sma100": 324516.58631362376,
-        "gap_pct": -23.290361572021357,
-        "cost_rate_pct": 0.23354282535034177,
+        "price": 250689.0,
+        "sma100": 324577.2934777048,
+        "gap_pct": -22.764467805502907,
+        "cost_rate_pct": 0.2315131497592635,
         "venue": "板(Lightning)"
       }
     },
@@ -621,13 +621,13 @@
       "strategy": "RSI14 逆張り(30/70)",
       "signal": 1,
       "action": "保有継続",
-      "rationale": "RSI14 は 48.8。30〜70の中立ゾーンなので前回の状態を引き継ぐ。 参考: 直近のニュース5件のトーンは中立。 往復コストは約0.47%（板(Lightning)）。",
+      "rationale": "RSI14 は 49.7。30〜70の中立ゾーンなので前回の状態を引き継ぐ。 参考: 直近のニュース6件のトーンは中立。 往復コストは約0.46%（板(Lightning)）。",
       "indicators": {
-        "price": 248935.5,
-        "rsi14": 48.77173750926378,
+        "price": 250689.0,
+        "rsi14": 49.699910176645346,
         "buy_below": 30,
         "sell_above": 70,
-        "cost_rate_pct": 0.23354282535034177,
+        "cost_rate_pct": 0.2315131497592635,
         "venue": "板(Lightning)"
       }
     },
@@ -636,12 +636,12 @@
       "strategy": "ドンチャン 20/10 ブレイク",
       "signal": 1,
       "action": "保有継続",
-      "rationale": "現在値 248,936円 / 20日高値 257,041円 / 10日安値 240,252円。高値と安値の間なので前回の状態を継続。 参考: 直近のニュース5件のトーンは中立。 往復コストは約0.47%（板(Lightning)）。",
+      "rationale": "現在値 250,689円 / 20日高値 257,041円 / 10日安値 240,252円。高値と安値の間なので前回の状態を継続。 参考: 直近のニュース6件のトーンは中立。 往復コストは約0.46%（板(Lightning)）。",
       "indicators": {
-        "price": 248935.5,
+        "price": 250689.0,
         "high20": 257041.16853920917,
         "low10": 240252.47109846957,
-        "cost_rate_pct": 0.23354282535034177,
+        "cost_rate_pct": 0.2315131497592635,
         "venue": "板(Lightning)"
       }
     },
@@ -650,12 +650,12 @@
       "strategy": "3か月モメンタム",
       "signal": 0,
       "action": "様子見",
-      "rationale": "90日前 423,013円 に対して現在値 248,936円 は安い（-41.15%）。高ければ保有。 参考: 直近のニュース5件のトーンは中立。 往復コストは約0.47%（板(Lightning)）。",
+      "rationale": "90日前 423,013円 に対して現在値 250,689円 は安い（-40.74%）。高ければ保有。 参考: 直近のニュース6件のトーンは中立。 往復コストは約0.46%（板(Lightning)）。",
       "indicators": {
-        "price": 248935.5,
+        "price": 250689.0,
         "price_90d_ago": 423012.74731219833,
-        "change_pct": -41.151773420133644,
-        "cost_rate_pct": 0.23354282535034177,
+        "change_pct": -40.73724690500102,
+        "cost_rate_pct": 0.2315131497592635,
         "venue": "板(Lightning)"
       }
     },
@@ -664,13 +664,13 @@
       "strategy": "MACD 12/26/9",
       "signal": 1,
       "action": "保有継続",
-      "rationale": "MACD線 -1,302 がシグナル線 -4,586 の上（ヒストグラム +3,283）。上なら保有。 参考: 直近のニュース5件のトーンは中立。 往復コストは約0.47%（板(Lightning)）。",
+      "rationale": "MACD線 -897 がシグナル線 -4,449 の上（ヒストグラム +3,553）。上なら保有。 参考: 直近のニュース6件のトーンは中立。 往復コストは約0.46%（板(Lightning)）。",
       "indicators": {
-        "price": 248935.5,
-        "macd": -1302.2920181012887,
-        "macd_signal": -4585.725992581721,
-        "histogram": 3283.433974480432,
-        "cost_rate_pct": 0.23354282535034177,
+        "price": 250689.0,
+        "macd": -896.5125511798833,
+        "macd_signal": -4449.467166130627,
+        "histogram": 3552.954614950744,
+        "cost_rate_pct": 0.2315131497592635,
         "venue": "板(Lightning)"
       }
     },
@@ -681,7 +681,7 @@
       "action": "保有継続",
       "rationale": "買い持ちは常に保有。現在値 10円。 参考: 直近のニュース0件のトーンは中立。 往復コストは約4.00%（販売所）。",
       "indicators": {
-        "price": 10.13,
+        "price": 10.22,
         "cost_rate_pct": 2.0,
         "venue": "販売所"
       }
@@ -691,12 +691,12 @@
       "strategy": "SMA 5/20 クロス",
       "signal": 1,
       "action": "保有継続",
-      "rationale": "短期5日線 11円 が長期20日線 10円 の上（乖離 +7.21%）。上なら保有、下なら現金。 参考: 直近のニュース0件のトーンは中立。 往復コストは約4.00%（販売所）。",
+      "rationale": "短期5日線 11円 が長期20日線 10円 の上（乖離 +7.15%）。上なら保有、下なら現金。 参考: 直近のニュース0件のトーンは中立。 往復コストは約4.00%（販売所）。",
       "indicators": {
-        "price": 10.13,
-        "sma5": 10.695549292279148,
-        "sma20": 9.975803015962263,
-        "gap_pct": 7.214920695258509,
+        "price": 10.22,
+        "sma5": 10.686237778534025,
+        "sma20": 9.973475137525984,
+        "gap_pct": 7.146582622201714,
         "cost_rate_pct": 2.0,
         "venue": "販売所"
       }
@@ -706,12 +706,12 @@
       "strategy": "SMA 20/50 クロス",
       "signal": 0,
       "action": "様子見",
-      "rationale": "短期20日線 10円 が長期50日線 12円 の下（乖離 -15.58%）。上なら保有、下なら現金。 参考: 直近のニュース0件のトーンは中立。 往復コストは約4.00%（販売所）。",
+      "rationale": "短期20日線 10円 が長期50日線 12円 の下（乖離 -15.60%）。上なら保有、下なら現金。 参考: 直近のニュース0件のトーンは中立。 往復コストは約4.00%（販売所）。",
       "indicators": {
-        "price": 10.13,
-        "sma20": 9.975803015962263,
-        "sma50": 11.817379847865189,
-        "gap_pct": -15.583630683036787,
+        "price": 10.22,
+        "sma20": 9.973475137525984,
+        "sma50": 11.816448696490674,
+        "gap_pct": -15.596678886373272,
         "cost_rate_pct": 2.0,
         "venue": "販売所"
       }
@@ -723,10 +723,10 @@
       "action": "様子見",
       "rationale": "短期50日線 12円 が長期100日線 16円 の下（乖離 -27.98%）。上なら保有、下なら現金。 参考: 直近のニュース0件のトーンは中立。 往復コストは約4.00%（販売所）。",
       "indicators": {
-        "price": 10.13,
-        "sma50": 11.817379847865189,
-        "sma100": 16.40827071651428,
-        "gap_pct": -27.979126795053066,
+        "price": 10.22,
+        "sma50": 11.816448696490674,
+        "sma100": 16.407805140827023,
+        "gap_pct": -27.98275823566323,
         "cost_rate_pct": 2.0,
         "venue": "販売所"
       }
@@ -736,11 +736,11 @@
       "strategy": "100日線より上で保有",
       "signal": 0,
       "action": "様子見",
-      "rationale": "現在値 10円 が100日線 16円 を下回っている（-38.26%）。上なら保有。 参考: 直近のニュース0件のトーンは中立。 往復コストは約4.00%（販売所）。",
+      "rationale": "現在値 10円 が100日線 16円 を下回っている（-37.71%）。上なら保有。 参考: 直近のニュース0件のトーンは中立。 往復コストは約4.00%（販売所）。",
       "indicators": {
-        "price": 10.13,
-        "sma100": 16.40827071651428,
-        "gap_pct": -38.26284210556964,
+        "price": 10.22,
+        "sma100": 16.407805140827023,
+        "gap_pct": -37.71257086318085,
         "cost_rate_pct": 2.0,
         "venue": "販売所"
       }
@@ -750,10 +750,10 @@
       "strategy": "RSI14 逆張り(30/70)",
       "signal": 1,
       "action": "保有継続",
-      "rationale": "RSI14 は 44.5。30〜70の中立ゾーンなので前回の状態を引き継ぐ。 参考: 直近のニュース0件のトーンは中立。 往復コストは約4.00%（販売所）。",
+      "rationale": "RSI14 は 45.4。30〜70の中立ゾーンなので前回の状態を引き継ぐ。 参考: 直近のニュース0件のトーンは中立。 往復コストは約4.00%（販売所）。",
       "indicators": {
-        "price": 10.13,
-        "rsi14": 44.47114062575911,
+        "price": 10.22,
+        "rsi14": 45.37551948030959,
         "buy_below": 30,
         "sell_above": 70,
         "cost_rate_pct": 2.0,
@@ -767,7 +767,7 @@
       "action": "保有継続",
       "rationale": "現在値 10円 / 20日高値 11円 / 10日安値 10円。高値と安値の間なので前回の状態を継続。 参考: 直近のニュース0件のトーンは中立。 往復コストは約4.00%（販売所）。",
       "indicators": {
-        "price": 10.13,
+        "price": 10.22,
         "high20": 11.422330054087436,
         "low10": 9.74987361780459,
         "cost_rate_pct": 2.0,
@@ -779,11 +779,11 @@
       "strategy": "3か月モメンタム",
       "signal": 0,
       "action": "様子見",
-      "rationale": "90日前 14円 に対して現在値 10円 は安い（-28.35%）。高ければ保有。 参考: 直近のニュース0件のトーンは中立。 往復コストは約4.00%（販売所）。",
+      "rationale": "90日前 14円 に対して現在値 10円 は安い（-27.72%）。高ければ保有。 参考: 直近のニュース0件のトーンは中立。 往復コストは約4.00%（販売所）。",
       "indicators": {
-        "price": 10.13,
+        "price": 10.22,
         "price_90d_ago": 14.139104155415858,
-        "change_pct": -28.354725386758005,
+        "change_pct": -27.718192838367905,
         "cost_rate_pct": 2.0,
         "venue": "販売所"
       }
@@ -795,10 +795,10 @@
       "action": "保有継続",
       "rationale": "MACD線 -0 がシグナル線 -1 の上（ヒストグラム +0）。上なら保有。 参考: 直近のニュース0件のトーンは中立。 往復コストは約4.00%（販売所）。",
       "indicators": {
-        "price": 10.13,
-        "macd": -0.33219648307170146,
-        "macd_signal": -0.5753945391454739,
-        "histogram": 0.24319805607377243,
+        "price": 10.22,
+        "macd": -0.3334276324258525,
+        "macd_signal": -0.5773837260197764,
+        "histogram": 0.2439560935939239,
         "cost_rate_pct": 2.0,
         "venue": "販売所"
       }
@@ -808,14 +808,14 @@
       "strategy": "Claudeの判断",
       "signal": 0,
       "action": "様子見",
-      "rationale": "週1回の判定に使う 12/15 09:00 JST（00:00 UTC）の値は、この判断（12/15 01時台 JST）の時点でまだ出ていない。直近の判定（12/08 09:00 JST＝00:00 UTC の値 約760.3万円が100日線 約1,182.7万円の35.72%下）のとおり、2026-12-14-BTC の反証条件どおり flat を続ける（P-05, L-009, D-03）。12/14 09:00 JST（00:00 UTC）の値は 約767.9万円で、100日線（約1,154.2万円）の33.47%下、50日線（約1,024.0万円）の25.00%下、20日線（約849.6万円）の9.62%下。12/13 → 12/14 の変化は －0.06%、30日の変化は －29.63%。取得時点（12/14 16:12 UTC）の値 約760.7万円は 12/14 00:00 UTC の値の －0.94% だが、判定にも計算にも使わない（L-014）。position を変えないのでコストはかからない（P-02, P-08）。24時間の方向は見送る: 直前の値動き、移動平均との位置、報じられた材料（週間の下落率、量子計算をめぐる議論、ETF の週間流入など）は方向の根拠にしない（I-03, L-005, L-007, P-01）。値幅: 直近7日の日次変化の平均は 2.43%（12/14 の値まで）。日曜 12/13 → 12/14 の －0.06% は、12/13 の値までの平均（3.53%）の約0.02倍だった（P-09, I-10）。採点期間: 始まりは次のルーティンで、12/14 の昼の回（予定 03:17 UTC、12/14 16:15 UTC の時点で遅れ12.97時間で未着）なら 12/15 17:42 UTC（火）まで、昼の回が抜けて晩の回なら 12/16 01:42 UTC（水）まで（遅れの最大 32.42時間＋6時間、L-016）。終わりは始まりから21時間以上あとの最初の回で、早くて 12/15 13時台 UTC（火）、遅くて 12/17 15:54 UTC（木）。直近の昼の回と同じ遅れ（13.65～16.47時間）なら始まりは 12/14 16:56～19:45 UTC（月）で、月曜は約4～7時間、残りは火曜。どの場合も週末は入らず、FOMC（12/09）は済んでおり、このリポジトリで値幅を確かめた日程は入らない（I-12, L-008, L-015）。次に来る回は 2026-12-14 の3件の終わりも兼ね、JST の日付は 12/15 になる。12/15 の昼の回が遅れ11.72時間未満で走ると上書きされ、記録上の時点が後の回にずれうる（L-017）。（判断 2026-12-15-BTC、363時間前、確信度 None） 往復コストは約0.41%（板(Lightning)）。",
+      "rationale": "週1回の判定に使う 12/15 09:00 JST（00:00 UTC）の値は、この判断（12/15 01時台 JST）の時点でまだ出ていない。直近の判定（12/08 09:00 JST＝00:00 UTC の値 約760.3万円が100日線 約1,182.7万円の35.72%下）のとおり、2026-12-14-BTC の反証条件どおり flat を続ける（P-05, L-009, D-03）。12/14 09:00 JST（00:00 UTC）の値は 約767.9万円で、100日線（約1,154.2万円）の33.47%下、50日線（約1,024.0万円）の25.00%下、20日線（約849.6万円）の9.62%下。12/13 → 12/14 の変化は －0.06%、30日の変化は －29.63%。取得時点（12/14 16:12 UTC）の値 約760.7万円は 12/14 00:00 UTC の値の －0.94% だが、判定にも計算にも使わない（L-014）。position を変えないのでコストはかからない（P-02, P-08）。24時間の方向は見送る: 直前の値動き、移動平均との位置、報じられた材料（週間の下落率、量子計算をめぐる議論、ETF の週間流入など）は方向の根拠にしない（I-03, L-005, L-007, P-01）。値幅: 直近7日の日次変化の平均は 2.43%（12/14 の値まで）。日曜 12/13 → 12/14 の －0.06% は、12/13 の値までの平均（3.53%）の約0.02倍だった（P-09, I-10）。採点期間: 始まりは次のルーティンで、12/14 の昼の回（予定 03:17 UTC、12/14 16:15 UTC の時点で遅れ12.97時間で未着）なら 12/15 17:42 UTC（火）まで、昼の回が抜けて晩の回なら 12/16 01:42 UTC（水）まで（遅れの最大 32.42時間＋6時間、L-016）。終わりは始まりから21時間以上あとの最初の回で、早くて 12/15 13時台 UTC（火）、遅くて 12/17 15:54 UTC（木）。直近の昼の回と同じ遅れ（13.65～16.47時間）なら始まりは 12/14 16:56～19:45 UTC（月）で、月曜は約4～7時間、残りは火曜。どの場合も週末は入らず、FOMC（12/09）は済んでおり、このリポジトリで値幅を確かめた日程は入らない（I-12, L-008, L-015）。次に来る回は 2026-12-14 の3件の終わりも兼ね、JST の日付は 12/15 になる。12/15 の昼の回が遅れ11.72時間未満で走ると上書きされ、記録上の時点が後の回にずれうる（L-017）。（判断 2026-12-15-BTC、370時間前、確信度 None） 往復コストは約0.47%（板(Lightning)）。",
       "indicators": {
-        "price": 7786536.5,
+        "price": 7819708.5,
         "call_id": "2026-12-15-BTC",
         "position": "flat",
         "outlook": "flat",
         "confidence": null,
-        "age_hours": 362.5,
+        "age_hours": 370.4,
         "playbook_refs": [
           "P-01",
           "P-02",
@@ -828,7 +828,7 @@
           "I-12",
           "D-03"
         ],
-        "cost_rate_pct": 0.20353815846108217,
+        "cost_rate_pct": 0.23457290000004474,
         "venue": "板(Lightning)"
       }
     },
@@ -837,14 +837,14 @@
       "strategy": "Claudeの判断",
       "signal": 0,
       "action": "様子見",
-      "rationale": "週1回の判定に使う 12/15 09:00 JST（00:00 UTC）の値は、この判断の時点でまだ出ていない。直近の判定（12/08 09:00 JST＝00:00 UTC の値 約23.14万円が100日線 約35.67万円の35.12%下）のとおり、2026-12-14-ETH の反証条件どおり flat を続ける（P-05, L-009, D-03）。12/14 09:00 JST（00:00 UTC）の値は 約23.71万円で、100日線（約34.76万円）の31.78%下、50日線（約29.54万円）の19.74%下、20日線（約24.84万円）の4.56%下。12/13 → 12/14 の変化は +0.78%、30日の変化は －23.18%。取得時点（12/14 16:12 UTC）の値 約23.61万円は 12/14 00:00 UTC の値の －0.45% だが、判定にも計算にも使わない（L-014）。position を変えないのでコストはかからない（P-02, P-08）。24時間の方向は見送る: 直前の値動き、移動平均との位置は方向の根拠にしない（I-03, L-005）。報じられた材料も使わない（L-007）。値幅: 直近7日の日次変化の平均は 1.79%（12/14 の値まで）。日曜 12/13 → 12/14 の +0.78% は、12/13 の値までの平均（2.79%）の約0.28倍だった（P-09, I-10）。採点期間は BTC と同じで、始まりの上限は 12/15 17:42 UTC（昼の回）／12/16 01:42 UTC（昼の回が抜けた場合）、終わりは 12/15 13時台 UTC（火）～12/17 15:54 UTC（木）。どの場合も週末は入らない（L-015, L-016）。FOMC は判断より前で入らない（I-12, L-008）。昼の枠どうしの上書きで記録上の時点がずれうる（L-017）。（判断 2026-12-15-ETH、363時間前、確信度 None） 往復コストは約0.47%（板(Lightning)）。",
+      "rationale": "週1回の判定に使う 12/15 09:00 JST（00:00 UTC）の値は、この判断の時点でまだ出ていない。直近の判定（12/08 09:00 JST＝00:00 UTC の値 約23.14万円が100日線 約35.67万円の35.12%下）のとおり、2026-12-14-ETH の反証条件どおり flat を続ける（P-05, L-009, D-03）。12/14 09:00 JST（00:00 UTC）の値は 約23.71万円で、100日線（約34.76万円）の31.78%下、50日線（約29.54万円）の19.74%下、20日線（約24.84万円）の4.56%下。12/13 → 12/14 の変化は +0.78%、30日の変化は －23.18%。取得時点（12/14 16:12 UTC）の値 約23.61万円は 12/14 00:00 UTC の値の －0.45% だが、判定にも計算にも使わない（L-014）。position を変えないのでコストはかからない（P-02, P-08）。24時間の方向は見送る: 直前の値動き、移動平均との位置は方向の根拠にしない（I-03, L-005）。報じられた材料も使わない（L-007）。値幅: 直近7日の日次変化の平均は 1.79%（12/14 の値まで）。日曜 12/13 → 12/14 の +0.78% は、12/13 の値までの平均（2.79%）の約0.28倍だった（P-09, I-10）。採点期間は BTC と同じで、始まりの上限は 12/15 17:42 UTC（昼の回）／12/16 01:42 UTC（昼の回が抜けた場合）、終わりは 12/15 13時台 UTC（火）～12/17 15:54 UTC（木）。どの場合も週末は入らない（L-015, L-016）。FOMC は判断より前で入らない（I-12, L-008）。昼の枠どうしの上書きで記録上の時点がずれうる（L-017）。（判断 2026-12-15-ETH、370時間前、確信度 None） 往復コストは約0.46%（板(Lightning)）。",
       "indicators": {
-        "price": 248935.5,
+        "price": 250689.0,
         "call_id": "2026-12-15-ETH",
         "position": "flat",
         "outlook": "flat",
         "confidence": null,
-        "age_hours": 362.5,
+        "age_hours": 370.4,
         "playbook_refs": [
           "P-01",
           "P-02",
@@ -856,7 +856,7 @@
           "I-12",
           "D-03"
         ],
-        "cost_rate_pct": 0.23354282535034177,
+        "cost_rate_pct": 0.2315131497592635,
         "venue": "板(Lightning)"
       }
     },
@@ -865,14 +865,14 @@
       "strategy": "Claudeの判断",
       "signal": 0,
       "action": "様子見",
-      "rationale": "BAT は販売所でしか売買できず、往復5%超の可能性があるので既定は flat（B-01, P-08, L-006, L-009）。12/14 09:00 JST（00:00 UTC）の値は 約9.20円で、12/13 → 12/14 は －0.23%。12/11 の値 約8.92円（直近365日の 00:00 UTC の値の最安値）から +3.11%。100日線（約16.64円）の44.72%下、50日線（約15.34円）の40.03%下、20日線（約10.65円）の13.58%下、30日の変化は －46.78%。取得時点（12/14 16:12 UTC）の値 約9.63円は 12/14 00:00 UTC の値の +4.70% で、これを 12/14 の値として使うと日曜の変化の向きが逆に見える（L-014）。判断には使わない。直近7日の日次変化の平均は 1.97%（12/14 の値まで）で、往復コストより小さい。24時間の方向は見送る: 直前の値動きや移動平均との位置は24時間の方向の根拠にせず（I-03, L-005）、小型は反転と勢いが混在して決め打ちしにくい（P-04, P-01）。採点期間は BTC・ETH と同じで、週末は入らない（L-015, L-016）。（判断 2026-12-15-BAT、363時間前、確信度 None） 往復コストは約4.00%（販売所）。",
+      "rationale": "BAT は販売所でしか売買できず、往復5%超の可能性があるので既定は flat（B-01, P-08, L-006, L-009）。12/14 09:00 JST（00:00 UTC）の値は 約9.20円で、12/13 → 12/14 は －0.23%。12/11 の値 約8.92円（直近365日の 00:00 UTC の値の最安値）から +3.11%。100日線（約16.64円）の44.72%下、50日線（約15.34円）の40.03%下、20日線（約10.65円）の13.58%下、30日の変化は －46.78%。取得時点（12/14 16:12 UTC）の値 約9.63円は 12/14 00:00 UTC の値の +4.70% で、これを 12/14 の値として使うと日曜の変化の向きが逆に見える（L-014）。判断には使わない。直近7日の日次変化の平均は 1.97%（12/14 の値まで）で、往復コストより小さい。24時間の方向は見送る: 直前の値動きや移動平均との位置は24時間の方向の根拠にせず（I-03, L-005）、小型は反転と勢いが混在して決め打ちしにくい（P-04, P-01）。採点期間は BTC・ETH と同じで、週末は入らない（L-015, L-016）。（判断 2026-12-15-BAT、370時間前、確信度 None） 往復コストは約4.00%（販売所）。",
       "indicators": {
-        "price": 10.13,
+        "price": 10.22,
         "call_id": "2026-12-15-BAT",
         "position": "flat",
         "outlook": "flat",
         "confidence": null,
-        "age_hours": 362.5,
+        "age_hours": 370.4,
         "playbook_refs": [
           "P-01",
           "P-04",
@@ -894,8 +894,8 @@
       "holding": true,
       "cash": 0.0,
       "qty": 173849.48443533084,
-      "equity": 1761095.2773299015,
-      "total_return": 0.7610952773299016,
+      "equity": 1776741.7309290813,
+      "total_return": 0.7767417309290814,
       "n_trades": 5,
       "realized_pnl": 980736.7159654987,
       "cost_paid": 135428.8103780968
@@ -906,8 +906,8 @@
       "holding": true,
       "cash": 0.0,
       "qty": 166901.78387141117,
-      "equity": 1690715.0706173952,
-      "total_return": 0.6907150706173952,
+      "equity": 1705736.2311658224,
+      "total_return": 0.7057362311658224,
       "n_trades": 3,
       "realized_pnl": 881150.0060146755,
       "cost_paid": 94883.9538221159
@@ -930,8 +930,8 @@
       "holding": true,
       "cash": 0.0,
       "qty": 129389.91019578394,
-      "equity": 1310719.7902832914,
-      "total_return": 0.31071979028329144,
+      "equity": 1322364.882200912,
+      "total_return": 0.3223648822009122,
       "n_trades": 13,
       "realized_pnl": 270945.33188910806,
       "cost_paid": 286609.67394616257
@@ -942,8 +942,8 @@
       "holding": true,
       "cash": 0.0,
       "qty": 108682.76334859902,
-      "equity": 1100956.3927213082,
-      "total_return": 0.10095639272130819,
+      "equity": 1110737.8414226822,
+      "total_return": 0.11073784142268206,
       "n_trades": 9,
       "realized_pnl": 231614.81081899407,
       "cost_paid": 215677.29173994914
@@ -973,6 +973,18 @@
       "cost_paid": 9011.197861565044
     },
     {
+      "symbol": "BTC",
+      "strategy": "SMA 5/20 クロス",
+      "holding": true,
+      "cash": 0.0,
+      "qty": 0.12884747387787046,
+      "equity": 1007549.6866863116,
+      "total_return": 0.0075496866863116185,
+      "n_trades": 7,
+      "realized_pnl": -20255.037561174016,
+      "cost_paid": 14725.462639457352
+    },
+    {
       "symbol": "ETH",
       "strategy": "SMA 20/50 クロス",
       "holding": false,
@@ -983,18 +995,6 @@
       "n_trades": 4,
       "realized_pnl": 3513.3087833632017,
       "cost_paid": 9585.322091655253
-    },
-    {
-      "symbol": "BTC",
-      "strategy": "SMA 5/20 クロス",
-      "holding": true,
-      "cash": 0.0,
-      "qty": 0.12884747387787046,
-      "equity": 1003275.558282835,
-      "total_return": 0.0032755582828349894,
-      "n_trades": 7,
-      "realized_pnl": -20255.037561174016,
-      "cost_paid": 14725.462639457352
     },
     {
       "symbol": "BAT",
@@ -1038,8 +1038,8 @@
       "holding": true,
       "cash": 0.0,
       "qty": 3.885571799490241,
-      "equity": 967256.7586920029,
-      "total_return": -0.032743241307997106,
+      "equity": 974070.108842409,
+      "total_return": -0.025929891157591034,
       "n_trades": 5,
       "realized_pnl": -33521.40477228095,
       "cost_paid": 11639.97843821004
@@ -1050,8 +1050,8 @@
       "holding": true,
       "cash": 0.0,
       "qty": 3.7860064634012622,
-      "equity": 942471.4119700249,
-      "total_return": -0.05752858802997507,
+      "equity": 949110.174303599,
+      "total_return": -0.05088982569640099,
       "n_trades": 7,
       "realized_pnl": -4486.6715517817065,
       "cost_paid": 17163.8927685145
@@ -1062,8 +1062,8 @@
       "holding": true,
       "cash": 0.0,
       "qty": 85923.9401281985,
-      "equity": 870409.5134986509,
-      "total_return": -0.1295904865013492,
+      "equity": 878142.6681101888,
+      "total_return": -0.12185733188981118,
       "n_trades": 1,
       "realized_pnl": 0.0,
       "cost_paid": 19607.843137255055
@@ -1074,8 +1074,8 @@
       "holding": true,
       "cash": 0.0,
       "qty": 0.11163627186823923,
-      "equity": 869259.9056259679,
-      "total_return": -0.1307400943740321,
+      "equity": 872963.1040363811,
+      "total_return": -0.1270368959636189,
       "n_trades": 13,
       "realized_pnl": -138170.76013890898,
       "cost_paid": 27743.699008211504
@@ -1122,8 +1122,8 @@
       "holding": true,
       "cash": 0.0,
       "qty": 3.2060793837706107,
-      "equity": 798106.9744386289,
-      "total_return": -0.20189302556137112,
+      "equity": 803728.8346380707,
+      "total_return": -0.19627116536192935,
       "n_trades": 5,
       "realized_pnl": 3755.345108149457,
       "cost_paid": 12172.166093680216
@@ -1194,8 +1194,8 @@
       "holding": true,
       "cash": 0.0,
       "qty": 2.849364623591048,
-      "equity": 709308.0072559493,
-      "total_return": -0.29069199274405066,
+      "equity": 714304.3681234163,
+      "total_return": -0.28569563187658364,
       "n_trades": 11,
       "realized_pnl": -305309.1420834047,
       "cost_paid": 24654.69369102744
@@ -1206,8 +1206,8 @@
       "holding": true,
       "cash": 0.0,
       "qty": 0.09007096517599325,
-      "equity": 701340.8579331003,
-      "total_return": -0.2986591420668997,
+      "equity": 704328.6919899185,
+      "total_return": -0.29567130801008157,
       "n_trades": 1,
       "realized_pnl": 0.0,
       "cost_paid": 2199.207002774696
@@ -1218,8 +1218,8 @@
       "holding": true,
       "cash": 0.0,
       "qty": 2.633889714265056,
-      "equity": 655668.6529654288,
-      "total_return": -0.34433134703457124,
+      "equity": 660287.1785793926,
+      "total_return": -0.33971282142060744,
       "n_trades": 1,
       "realized_pnl": 0.0,
       "cost_paid": 2258.871228968492
@@ -1230,8 +1230,8 @@
       "holding": true,
       "cash": 0.0,
       "qty": 0.0831118878100612,
-      "equity": 647153.7480169466,
-      "total_return": -0.3528462519830534,
+      "equity": 649910.7355593819,
+      "total_return": -0.35008926444061805,
       "n_trades": 1,
       "realized_pnl": 0.0,
       "cost_paid": 2112.173851175583
@@ -1251,301 +1251,301 @@
   ],
   "backtests": [
     {
-      "run_id": 329,
+      "run_id": 330,
       "symbol": "BTC",
       "strategy": "買い持ち(Buy&Hold)",
-      "days": 366,
-      "total_return": -0.4405200103556238,
+      "days": 365,
+      "total_return": -0.4334283238542066,
       "max_drawdown": -0.5493587389043412,
-      "sharpe": -0.92396948971739,
+      "sharpe": -0.8996836754711457,
       "n_trades": 1,
-      "cost_paid": 3172.3250180368
+      "cost_paid": 3672.3879031105707
     },
     {
-      "run_id": 329,
+      "run_id": 330,
       "symbol": "BTC",
       "strategy": "SMA 5/20 クロス",
-      "days": 366,
-      "total_return": -0.014167232230295701,
-      "max_drawdown": -0.15290316407007998,
-      "sharpe": 0.052297638676770106,
+      "days": 365,
+      "total_return": -0.010420600921105194,
+      "max_drawdown": -0.15447906983625825,
+      "sharpe": 0.06894314713355713,
       "n_trades": 8,
-      "cost_paid": 32889.46399729073
+      "cost_paid": 37980.10622732779
     },
     {
-      "run_id": 329,
+      "run_id": 330,
       "symbol": "BTC",
       "strategy": "SMA 20/50 クロス",
-      "days": 366,
-      "total_return": -0.04487043189518525,
-      "max_drawdown": -0.2088827462047872,
-      "sharpe": -0.0936785147800356,
+      "days": 365,
+      "total_return": -0.04664731752381779,
+      "max_drawdown": -0.20986422637655933,
+      "sharpe": -0.10204974888551813,
       "n_trades": 3,
-      "cost_paid": 12104.491999486243
+      "cost_paid": 13937.317809882665
     },
     {
-      "run_id": 329,
+      "run_id": 330,
       "symbol": "BTC",
       "strategy": "SMA 50/100 クロス",
-      "days": 366,
-      "total_return": -0.3323802147840067,
-      "max_drawdown": -0.4014068725882225,
-      "sharpe": -1.5433956119246832,
+      "days": 365,
+      "total_return": -0.333208480857498,
+      "max_drawdown": -0.40177830274913273,
+      "sharpe": -1.5509024611210491,
       "n_trades": 2,
-      "cost_paid": 6889.438911172537
+      "cost_paid": 7935.235852105819
     },
     {
-      "run_id": 329,
+      "run_id": 330,
       "symbol": "BTC",
       "strategy": "100日線より上で保有",
-      "days": 366,
-      "total_return": -0.08073391722138668,
-      "max_drawdown": -0.17366280433772951,
-      "sharpe": -0.2721440853464621,
+      "days": 365,
+      "total_return": -0.08244408382697077,
+      "max_drawdown": -0.1741755508820776,
+      "sharpe": -0.28077238249508424,
       "n_trades": 3,
-      "cost_paid": 11619.829661318086
+      "cost_paid": 13379.405786247014
     },
     {
-      "run_id": 329,
+      "run_id": 330,
       "symbol": "BTC",
       "strategy": "RSI14 逆張り(30/70)",
-      "days": 366,
-      "total_return": -0.26707252616001653,
-      "max_drawdown": -0.39346155083221646,
-      "sharpe": -0.500776081830375,
+      "days": 365,
+      "total_return": -0.355988266433914,
+      "max_drawdown": -0.42895798017676423,
+      "sharpe": -0.7781671630309045,
       "n_trades": 2,
-      "cost_paid": 7466.880011265372
+      "cost_paid": 7830.71612353524
     },
     {
-      "run_id": 329,
+      "run_id": 330,
       "symbol": "BTC",
       "strategy": "ドンチャン 20/10 ブレイク",
-      "days": 366,
-      "total_return": 0.05125024477421403,
-      "max_drawdown": -0.14056560053104328,
-      "sharpe": 0.34386274597745514,
+      "days": 365,
+      "total_return": 0.04734247355132326,
+      "max_drawdown": -0.14269675004939686,
+      "sharpe": 0.3262412197190706,
       "n_trades": 6,
-      "cost_paid": 24684.26014214952
+      "cost_paid": 28395.076586847754
     },
     {
-      "run_id": 329,
+      "run_id": 330,
       "symbol": "BTC",
       "strategy": "3か月モメンタム",
-      "days": 366,
-      "total_return": -0.32623270001272464,
-      "max_drawdown": -0.3515217208077098,
-      "sharpe": -1.678595156079506,
+      "days": 365,
+      "total_return": -0.327068592849284,
+      "max_drawdown": -0.3521256438532987,
+      "sharpe": -1.6856571861464595,
       "n_trades": 2,
-      "cost_paid": 6766.17646048236
+      "cost_paid": 7793.262264573508
     },
     {
-      "run_id": 329,
+      "run_id": 330,
       "symbol": "BTC",
       "strategy": "MACD 12/26/9",
-      "days": 366,
-      "total_return": 0.006019701784568676,
-      "max_drawdown": -0.3379024862259281,
-      "sharpe": 0.18493142481181318,
+      "days": 365,
+      "total_return": 0.004053998036010142,
+      "max_drawdown": -0.3387239012291169,
+      "sharpe": 0.1792996106416375,
       "n_trades": 10,
-      "cost_paid": 45913.222875041276
+      "cost_paid": 52758.408285623125
     },
     {
-      "run_id": 329,
+      "run_id": 330,
       "symbol": "ETH",
       "strategy": "買い持ち(Buy&Hold)",
-      "days": 366,
-      "total_return": -0.46779442240489133,
+      "days": 365,
+      "total_return": -0.4643934469016523,
       "max_drawdown": -0.5978961792762563,
-      "sharpe": -0.7180451756931358,
+      "sharpe": -0.7084422304568887,
       "n_trades": 1,
-      "cost_paid": 3575.8242433485048
+      "cost_paid": 3552.6610689437475
     },
     {
-      "run_id": 329,
+      "run_id": 330,
       "symbol": "ETH",
       "strategy": "SMA 5/20 クロス",
-      "days": 366,
-      "total_return": 0.107624384809208,
-      "max_drawdown": -0.2122790355329488,
-      "sharpe": 0.4619519961144245,
+      "days": 365,
+      "total_return": 0.13889366540456027,
+      "max_drawdown": -0.21218310009196362,
+      "sharpe": 0.5425880572755457,
       "n_trades": 8,
-      "cost_paid": 36810.046855418055
+      "cost_paid": 37222.6448625099
     },
     {
-      "run_id": 329,
+      "run_id": 330,
       "symbol": "ETH",
       "strategy": "SMA 20/50 クロス",
-      "days": 366,
-      "total_return": 0.28121449615528693,
-      "max_drawdown": -0.14993376294920202,
-      "sharpe": 0.9206725122069956,
+      "days": 365,
+      "total_return": 0.2813185189319185,
+      "max_drawdown": -0.1498992548883783,
+      "sharpe": 0.9221859990512602,
       "n_trades": 2,
-      "cost_paid": 9926.904154931268
+      "cost_paid": 9841.04361087648
     },
     {
-      "run_id": 329,
+      "run_id": 330,
       "symbol": "ETH",
       "strategy": "SMA 50/100 クロス",
-      "days": 366,
-      "total_return": -0.42765527921483015,
-      "max_drawdown": -0.4682176632441126,
-      "sharpe": -1.6615981203886254,
+      "days": 365,
+      "total_return": -0.42760881011287644,
+      "max_drawdown": -0.4681960757766638,
+      "sharpe": -1.6636305184444853,
       "n_trades": 2,
-      "cost_paid": 7084.053231222857
+      "cost_paid": 7022.751753179856
     },
     {
-      "run_id": 329,
+      "run_id": 330,
       "symbol": "ETH",
       "strategy": "100日線より上で保有",
-      "days": 366,
-      "total_return": 0.005571027639281967,
-      "max_drawdown": -0.2124266801220539,
-      "sharpe": 0.15316876525835058,
+      "days": 365,
+      "total_return": 0.005856807401159347,
+      "max_drawdown": -0.21236273644690784,
+      "sharpe": 0.15440258030649728,
       "n_trades": 7,
-      "cost_paid": 31579.115678763206
+      "cost_paid": 31309.166447293723
     },
     {
-      "run_id": 329,
+      "run_id": 330,
       "symbol": "ETH",
       "strategy": "RSI14 逆張り(30/70)",
-      "days": 366,
-      "total_return": -0.08187095048238924,
-      "max_drawdown": -0.34534186595670335,
-      "sharpe": 0.09673191840640434,
+      "days": 365,
+      "total_return": -0.28050244906910593,
+      "max_drawdown": -0.45395444448756306,
+      "sharpe": -0.3388188734764808,
       "n_trades": 2,
-      "cost_paid": 9368.736849193856
+      "cost_paid": 7751.050158073588
     },
     {
-      "run_id": 329,
+      "run_id": 330,
       "symbol": "ETH",
       "strategy": "ドンチャン 20/10 ブレイク",
-      "days": 366,
-      "total_return": 0.11379096487649787,
-      "max_drawdown": -0.12274777781357227,
-      "sharpe": 0.5530012455214629,
+      "days": 365,
+      "total_return": 0.12190972273335698,
+      "max_drawdown": -0.12274777781357238,
+      "sharpe": 0.5824857244093415,
       "n_trades": 6,
-      "cost_paid": 30431.333031756127
+      "cost_paid": 30188.818893737745
     },
     {
-      "run_id": 329,
+      "run_id": 330,
       "symbol": "ETH",
       "strategy": "3か月モメンタム",
-      "days": 366,
-      "total_return": -0.38362789865159663,
-      "max_drawdown": -0.4091690676681974,
-      "sharpe": -1.6223665197852302,
+      "days": 365,
+      "total_return": -0.38355283155040043,
+      "max_drawdown": -0.40913311841118905,
+      "sharpe": -1.6241498172220703,
       "n_trades": 3,
-      "cost_paid": 12127.049146541529
+      "cost_paid": 12022.329356852351
     },
     {
-      "run_id": 329,
+      "run_id": 330,
       "symbol": "ETH",
       "strategy": "MACD 12/26/9",
-      "days": 366,
-      "total_return": 0.17531501679078598,
-      "max_drawdown": -0.26047552658501505,
-      "sharpe": 0.6125037826256355,
+      "days": 365,
+      "total_return": 0.18402642536744196,
+      "max_drawdown": -0.2604154840321544,
+      "sharpe": 0.6326156954592423,
       "n_trades": 9,
-      "cost_paid": 49605.6539198074
+      "cost_paid": 49203.00368992766
     },
     {
-      "run_id": 329,
+      "run_id": 330,
       "symbol": "BAT",
       "strategy": "買い持ち(Buy&Hold)",
-      "days": 366,
-      "total_return": -0.710784156579946,
+      "days": 365,
+      "total_return": -0.6981093522628709,
       "max_drawdown": -0.75052522564595,
-      "sharpe": -0.7900920868198267,
+      "sharpe": -0.7478424544058098,
       "n_trades": 1,
-      "cost_paid": 25510.20728868457
+      "cost_paid": 25768.876764543253
     },
     {
-      "run_id": 329,
+      "run_id": 330,
       "symbol": "BAT",
       "strategy": "SMA 5/20 クロス",
-      "days": 366,
-      "total_return": -0.32428320487748974,
+      "days": 365,
+      "total_return": -0.31827979801065587,
       "max_drawdown": -0.6789556589404655,
-      "sharpe": -0.22447043528725483,
+      "sharpe": -0.21176579234134216,
       "n_trades": 11,
-      "cost_paid": 297314.8484510133
+      "cost_paid": 297437.3669584997
     },
     {
-      "run_id": 329,
+      "run_id": 330,
       "symbol": "BAT",
       "strategy": "SMA 20/50 クロス",
-      "days": 366,
+      "days": 365,
       "total_return": 0.30768481876992926,
       "max_drawdown": -0.5035203587595395,
-      "sharpe": 0.7064728975881841,
+      "sharpe": 0.7074413245663127,
       "n_trades": 2,
       "cost_paid": 82328.95031888502
     },
     {
-      "run_id": 329,
+      "run_id": 330,
       "symbol": "BAT",
       "strategy": "SMA 50/100 クロス",
-      "days": 366,
+      "days": 365,
       "total_return": -0.5895575020851038,
       "max_drawdown": -0.7425345105796546,
-      "sharpe": -0.8652722721522402,
+      "sharpe": -0.866459196057548,
       "n_trades": 2,
       "cost_paid": 59911.04547705401
     },
     {
-      "run_id": 329,
+      "run_id": 330,
       "symbol": "BAT",
       "strategy": "100日線より上で保有",
-      "days": 366,
+      "days": 365,
       "total_return": -0.23813190904590986,
       "max_drawdown": -0.5692544131900762,
-      "sharpe": -0.042594917423713505,
+      "sharpe": -0.04265322612637173,
       "n_trades": 3,
       "cost_paid": 98806.84862485914
     },
     {
-      "run_id": 329,
+      "run_id": 330,
       "symbol": "BAT",
       "strategy": "RSI14 逆張り(30/70)",
-      "days": 366,
-      "total_return": -0.3007786329436066,
-      "max_drawdown": -0.5717132840413277,
-      "sharpe": -0.2768633603948585,
+      "days": 365,
+      "total_return": -0.5724572280072637,
+      "max_drawdown": -0.7285134890601948,
+      "sharpe": -0.9689165699338564,
       "n_trades": 2,
-      "cost_paid": 61142.16720735196
+      "cost_paid": 44857.42584204124
     },
     {
-      "run_id": 329,
+      "run_id": 330,
       "symbol": "BAT",
       "strategy": "ドンチャン 20/10 ブレイク",
-      "days": 366,
-      "total_return": -0.008546038578152615,
+      "days": 365,
+      "total_return": 0.0002625356101955134,
       "max_drawdown": -0.5263071583508341,
-      "sharpe": 0.2954344176831559,
+      "sharpe": 0.3092504692988569,
       "n_trades": 5,
-      "cost_paid": 171646.04004170978
+      "cost_paid": 171825.80686188015
     },
     {
-      "run_id": 329,
+      "run_id": 330,
       "symbol": "BAT",
       "strategy": "3か月モメンタム",
-      "days": 366,
+      "days": 365,
       "total_return": -0.5359553683451646,
       "max_drawdown": -0.7240371648476176,
-      "sharpe": -0.6906909437741052,
+      "sharpe": -0.6916376794341793,
       "n_trades": 3,
       "cost_paid": 89954.92183060967
     },
     {
-      "run_id": 329,
+      "run_id": 330,
       "symbol": "BAT",
       "strategy": "MACD 12/26/9",
-      "days": 366,
-      "total_return": -0.46386529669941823,
-      "max_drawdown": -0.7416408985400246,
-      "sharpe": -0.4048111803657647,
+      "days": 365,
+      "total_return": -0.4733501160698437,
+      "max_drawdown": -0.7484464860458089,
+      "sharpe": -0.4265333606786347,
       "n_trades": 10,
-      "cost_paid": 208085.01498509318
+      "cost_paid": 203214.87739797967
     }
   ]
 }
