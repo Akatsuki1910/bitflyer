@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T11:41:24.610256+09:00",
+  "generated_at": "2026-12-30T19:54:25.980077+09:00",
   "rules": {
     "flat_band": 0.005,
     "horizon_tolerance_h": 3.0,
@@ -61,11 +61,15 @@
       "return": -0.13959251331651723,
       "n_trades": 2,
       "cost_paid": 4015.5237142310243,
-      "buy_and_hold_same_period": -0.341571171631471,
-      "rules_median_same_period": -0.1270368959636189,
+      "buy_and_hold_same_period": -0.3333446724280775,
+      "rules_median_same_period": -0.11612997638395595,
       "rank": 6,
       "of": 10,
       "table": [
+        {
+          "strategy": "SMA 5/20 クロス",
+          "return": 0.020138149307916464
+        },
         {
           "strategy": "SMA 20/50 クロス",
           "return": 0.012974407171988611
@@ -79,12 +83,8 @@
           "return": 0.009735986047187728
         },
         {
-          "strategy": "SMA 5/20 クロス",
-          "return": 0.0075496866863116185
-        },
-        {
           "strategy": "MACD 12/26/9",
-          "return": -0.1270368959636189
+          "return": -0.11612997638395595
         },
         {
           "strategy": "Claudeの判断",
@@ -100,11 +100,11 @@
         },
         {
           "strategy": "RSI14 逆張り(30/70)",
-          "return": -0.29567130801008157
+          "return": -0.28687132967690443
         },
         {
           "strategy": "買い持ち(Buy&Hold)",
-          "return": -0.341571171631471
+          "return": -0.3333446724280775
         }
       ]
     },
@@ -114,30 +114,30 @@
       "return": -0.18267589684869445,
       "n_trades": 4,
       "cost_paid": 9046.547122968565,
-      "buy_and_hold_same_period": -0.35153361140750794,
+      "buy_and_hold_same_period": -0.336736185210334,
       "rules_median_same_period": -0.20440179515394696,
-      "rank": 4,
+      "rank": 5,
       "of": 10,
       "table": [
         {
           "strategy": "ドンチャン 20/10 ブレイク",
-          "return": -0.013631153812367014
+          "return": 0.008876905913493882
+        },
+        {
+          "strategy": "SMA 5/20 クロス",
+          "return": -0.0037024776786070968
         },
         {
           "strategy": "SMA 20/50 クロス",
           "return": -0.014452086361382288
         },
         {
-          "strategy": "SMA 5/20 クロス",
-          "return": -0.025929891157591034
+          "strategy": "RSI14 逆張り(30/70)",
+          "return": -0.17793078824706954
         },
         {
           "strategy": "Claudeの判断",
           "return": -0.18267589684869445
-        },
-        {
-          "strategy": "RSI14 逆張り(30/70)",
-          "return": -0.19627116536192935
         },
         {
           "strategy": "100日線より上で保有",
@@ -153,11 +153,11 @@
         },
         {
           "strategy": "MACD 12/26/9",
-          "return": -0.28569563187658364
+          "return": -0.2693958415473312
         },
         {
           "strategy": "買い持ち(Buy&Hold)",
-          "return": -0.35153361140750794
+          "return": -0.336736185210334
         }
       ]
     },
@@ -167,18 +167,18 @@
       "return": 0.0,
       "n_trades": 0,
       "cost_paid": 0.0,
-      "buy_and_hold_same_period": -0.07511312217194566,
-      "rules_median_same_period": 0.16986327113533584,
+      "buy_and_hold_same_period": -0.05610859728506801,
+      "rules_median_same_period": 0.19390155752852745,
       "rank": 7,
       "of": 10,
       "table": [
         {
           "strategy": "ドンチャン 20/10 ブレイク",
-          "return": 0.8713190599908449
+          "return": 0.909770821497506
         },
         {
           "strategy": "SMA 5/20 クロス",
-          "return": 0.7965338828555724
+          "return": 0.8334489626402757
         },
         {
           "strategy": "SMA 20/50 クロス",
@@ -186,11 +186,11 @@
         },
         {
           "strategy": "MACD 12/26/9",
-          "return": 0.3927553820842222
+          "return": 0.42137364335992533
         },
         {
           "strategy": "RSI14 逆張り(30/70)",
-          "return": 0.16986327113533584
+          "return": 0.19390155752852745
         },
         {
           "strategy": "100日線より上で保有",
@@ -202,7 +202,7 @@
         },
         {
           "strategy": "買い持ち(Buy&Hold)",
-          "return": -0.07511312217194566
+          "return": -0.05610859728506801
         },
         {
           "strategy": "3か月モメンタム",
